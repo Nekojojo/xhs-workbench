@@ -968,362 +968,362 @@ var topicPlans = [
 
 var viralContent = [
   {
-    "title": "🔥11月底反攻，盯紧算力国产替代！",
-    "platform": "券商案例",
-    "author": "江海证券小白鲸",
-    "viralScore": 76,
-    "likes": 133,
-    "collects": 93,
-    "category": "科普",
-    "bizLine": "投教",
-    "tags": [
-      "江海证券小白鲸",
-      "科普"
-    ],
-    "link": "https://www.xiaohongshu.com/explore/6b09747f000000002a00d25c",
-    "analysis": "江海证券小白鲸用「科普」切入，点赞133，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
-    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
-    "id": 1
-  },
-  {
-    "title": "《长红客栈》正式开播！第1集铜跌成这样咋买？",
-    "platform": "券商案例",
-    "author": "国金证券",
-    "viralScore": 80,
-    "likes": 436,
-    "collects": 305,
-    "category": "科普",
-    "bizLine": "投教",
-    "tags": [
-      "国金证券",
-      "科普"
-    ],
-    "link": "https://www.xiaohongshu.com/explore/6ae1a4a90000000022036327",
-    "analysis": "国金证券用「科普」切入，点赞436，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
-    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
-    "id": 2
-  },
-  {
-    "title": "一分钟搞懂“面值退市”",
+    "title": "一文读懂“QDII”",
     "platform": "券商案例",
     "author": "招商证券财经社牛养成记",
-    "viralScore": 76,
-    "likes": 182,
-    "collects": 127,
+    "viralScore": 88,
+    "likes": 2479,
+    "collects": 1735,
     "category": "科普",
     "bizLine": "投教",
     "tags": [
       "招商证券财经社牛养成记",
       "科普"
     ],
-    "link": "https://www.xiaohongshu.com/explore/6a7ea785000000002403eeee",
-    "analysis": "招商证券财经社牛养成记用「一分钟」切入，点赞182，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
+    "link": "https://www.xiaohongshu.com/explore/6895b88b000000002502a78b",
+    "analysis": "招商证券财经社牛养成记用「读懂」切入，点赞2479，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
     "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
-    "id": 3
+    "id": 1
   },
   {
-    "title": "大盘缩量调整 短期有望变盘？",
+    "title": "一分钟搞懂创新药产业链",
     "platform": "券商案例",
-    "author": "国泰海通超人说",
-    "viralScore": 76,
-    "likes": 144,
-    "collects": 100,
-    "category": "科普",
-    "bizLine": "投教",
-    "tags": [
-      "国泰海通超人说",
-      "科普"
-    ],
-    "link": "https://www.xiaohongshu.com/explore/6a8e5cd70000000025018450",
-    "analysis": "国泰海通超人说用「科普」切入，点赞144，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
-    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
-    "id": 4
-  },
-  {
-    "title": "🔥年末行情重点：2026跨年妖启动！",
-    "platform": "小红书",
-    "author": "江海证券小白鲸",
-    "viralScore": 76,
-    "likes": 117,
-    "collects": 81,
-    "category": "数据卡片",
-    "bizLine": "投教",
-    "tags": [
-      "江海证券小白鲸",
-      "数据卡片"
-    ],
-    "link": "https://www.xiaohongshu.com/explore/6af3017100000000180281b3",
-    "analysis": "江海证券小白鲸用「数据卡片」切入，点赞117，是券商官方号在数据卡片类内容里的已验证样本，可借鉴其选题与结构。",
-    "template": "标题「XX日历/数据盘点」，图表化呈现，做成可收藏卡片。",
-    "id": 5
-  },
-  {
-    "title": "A股顶级科技公司TOP100强👍",
-    "platform": "小红书",
-    "author": "江海证券小白鲸",
-    "viralScore": 92,
-    "likes": 3681,
-    "collects": 2576,
-    "category": "合集榜单",
-    "bizLine": "投教",
-    "tags": [
-      "江海证券小白鲸",
-      "合集榜单"
-    ],
-    "link": "https://www.xiaohongshu.com/explore/67a5d1e2000000001800a92d",
-    "analysis": "江海证券小白鲸用「TOP」切入，点赞3681，是券商官方号在合集榜单类内容里的已验证样本，可借鉴其选题与结构。",
-    "template": "标题「XX赛道N大龙头/榜单」，正文按「赛道逻辑→清单→核心数据」做成可收藏清单。",
-    "id": 6
-  },
-  {
-    "title": "🔥12月值得紧盯的低价科技股！",
-    "platform": "小红书",
-    "author": "江海证券小白鲸",
-    "viralScore": 76,
-    "likes": 211,
-    "collects": 147,
-    "category": "科普",
-    "bizLine": "投教",
-    "tags": [
-      "江海证券小白鲸",
-      "科普"
-    ],
-    "link": "https://www.xiaohongshu.com/explore/6b0ebaf0000000002c0262b7",
-    "analysis": "江海证券小白鲸用「科普」切入，点赞211，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
-    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
-    "id": 7
-  },
-  {
-    "title": "🔥11月这三天，注意提前空仓！",
-    "platform": "小红书",
-    "author": "江海证券小白鲸",
-    "viralScore": 76,
-    "likes": 102,
-    "collects": 71,
-    "category": "科普",
-    "bizLine": "投教",
-    "tags": [
-      "江海证券小白鲸",
-      "科普"
-    ],
-    "link": "https://www.xiaohongshu.com/explore/6ae8768e0000000033019bbe",
-    "analysis": "江海证券小白鲸用「科普」切入，点赞102，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
-    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
-    "id": 8
-  },
-  {
-    "title": "《长红客栈》第6集： 钱庄提息银子又没了！",
-    "platform": "小红书",
     "author": "国金证券",
-    "viralScore": 80,
-    "likes": 402,
-    "collects": 281,
+    "viralScore": 88,
+    "likes": 2100,
+    "collects": 1470,
     "category": "科普",
     "bizLine": "投教",
     "tags": [
       "国金证券",
       "科普"
     ],
-    "link": "https://www.xiaohongshu.com/explore/6ae455ad000000000e02763b",
-    "analysis": "国金证券用「科普」切入，点赞402，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
+    "link": "https://www.xiaohongshu.com/explore/6a06ddfc000000003601b5ca",
+    "analysis": "国金证券用「一分钟」切入，点赞2100，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
     "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
-    "id": 9
+    "id": 2
   },
   {
-    "title": "《长红客栈》第5集：活水奔流开新局",
-    "platform": "小红书",
-    "author": "国金证券",
-    "viralScore": 76,
-    "likes": 319,
-    "collects": 223,
-    "category": "科普",
-    "bizLine": "投教",
-    "tags": [
-      "国金证券",
-      "科普"
-    ],
-    "link": "https://www.xiaohongshu.com/explore/6ae453f5000000000e026ae7",
-    "analysis": "国金证券用「科普」切入，点赞319，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
-    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
-    "id": 10
-  },
-  {
-    "title": "特斯拉汽车为何能 \"升空\"？技术原理拆解",
-    "platform": "小红书",
-    "author": "国金证券",
-    "viralScore": 76,
-    "likes": 290,
-    "collects": 203,
-    "category": "科普",
-    "bizLine": "投教",
-    "tags": [
-      "国金证券",
-      "科普"
-    ],
-    "link": "https://www.xiaohongshu.com/explore/6ad5dac8000000002f030862",
-    "analysis": "国金证券用「科普」切入，点赞290，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
-    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
-    "id": 11
-  },
-  {
-    "title": "华为昇腾，最近有哪些新消息？",
-    "platform": "小红书",
-    "author": "国金证券",
-    "viralScore": 76,
-    "likes": 131,
-    "collects": 91,
-    "category": "科普",
-    "bizLine": "投教",
-    "tags": [
-      "国金证券",
-      "科普"
-    ],
-    "link": "https://www.xiaohongshu.com/explore/6b0fb8db000000002003eb46",
-    "analysis": "国金证券用「科普」切入，点赞131，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
-    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
-    "id": 12
-  },
-  {
-    "title": "想要交易场内ETF，那你需要开通证券账户！",
-    "platform": "小红书",
-    "author": "广发证券",
-    "viralScore": 76,
-    "likes": 113,
-    "collects": 79,
-    "category": "科普",
-    "bizLine": "ETF",
-    "tags": [
-      "广发证券",
-      "科普"
-    ],
-    "link": "https://www.xiaohongshu.com/explore/6af51443000000002a02eaa3",
-    "analysis": "广发证券用「科普」切入，点赞113，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
-    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
-    "id": 13
-  },
-  {
-    "title": "🔥多重共振：物理AI概念10大龙头！",
-    "platform": "小红书",
-    "author": "江海证券组合家",
-    "viralScore": 76,
-    "likes": 100,
-    "collects": 70,
-    "category": "合集榜单",
-    "bizLine": "投教",
-    "tags": [
-      "江海证券组合家",
-      "合集榜单"
-    ],
-    "link": "https://www.xiaohongshu.com/explore/6ad75326000000002f03ac2f",
-    "analysis": "江海证券组合家用「10大」切入，点赞100，是券商官方号在合集榜单类内容里的已验证样本，可借鉴其选题与结构。",
-    "template": "标题「XX赛道N大龙头/榜单」，正文按「赛道逻辑→清单→核心数据」做成可收藏清单。",
-    "id": 14
-  },
-  {
-    "title": "不清楚是否适合炒股的可以先逃课",
-    "platform": "小红书",
+    "title": "看到高考语文作文那一刻我悟了 我全悟了",
+    "platform": "券商案例",
     "author": "东方财富",
-    "viralScore": 76,
-    "likes": 100,
-    "collects": 70,
+    "viralScore": 84,
+    "likes": 1181,
+    "collects": 826,
     "category": "科普",
     "bizLine": "投教",
     "tags": [
       "东方财富",
       "科普"
     ],
-    "link": "https://www.xiaohongshu.com/explore/6af1a3730000000035017822",
-    "analysis": "东方财富用「科普」切入，点赞100，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
+    "link": "https://www.xiaohongshu.com/explore/6a268dfe000000002201b5e8",
+    "analysis": "东方财富用「科普」切入，点赞1181，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
     "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
-    "id": 15
+    "id": 3
   },
   {
-    "title": "这样证券开户，一年多省几千！",
-    "platform": "小红书",
-    "author": "广发证券",
-    "viralScore": 92,
-    "likes": 4209,
-    "collects": 2946,
-    "category": "攻略",
-    "bizLine": "券商业务",
+    "title": "🔥八大中报预增主线",
+    "platform": "券商案例",
+    "author": "江海证券小白鲸",
+    "viralScore": 84,
+    "likes": 1064,
+    "collects": 744,
+    "category": "科普",
+    "bizLine": "投教",
     "tags": [
-      "广发证券",
-      "攻略"
+      "江海证券小白鲸",
+      "科普"
     ],
-    "link": "https://www.xiaohongshu.com/explore/66014c58000000000d00d8ec",
-    "analysis": "广发证券用「攻略」切入，点赞4209，是券商官方号在攻略类内容里的已验证样本，可借鉴其选题与结构。",
-    "template": "标题「新手如何/怎么XX」，正文分步骤卡片讲解，结尾引导关注。",
-    "id": 16
+    "link": "https://www.xiaohongshu.com/explore/6a3a69cf000000001702d5a3",
+    "analysis": "江海证券小白鲸用「科普」切入，点赞1064，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
+    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
+    "id": 4
   },
   {
-    "title": "股市上车指南📝｜新手如何购买第一支股票🥳",
+    "title": "一文读懂【财报怎么看】",
     "platform": "小红书",
-    "author": "东方财富证券",
-    "viralScore": 92,
-    "likes": 4074,
-    "collects": 2851,
+    "author": "招商证券财经社牛养成记",
+    "viralScore": 88,
+    "likes": 2478,
+    "collects": 1734,
     "category": "攻略",
     "bizLine": "投教",
     "tags": [
-      "东方财富证券",
+      "招商证券财经社牛养成记",
       "攻略"
     ],
-    "link": "https://www.xiaohongshu.com/explore/6757a768000000000603abf6",
-    "analysis": "东方财富证券用「指南」切入，点赞4074，是券商官方号在攻略类内容里的已验证样本，可借鉴其选题与结构。",
+    "link": "https://www.xiaohongshu.com/explore/67e12383000000001c03f911",
+    "analysis": "招商证券财经社牛养成记用「读懂」切入，点赞2478，是券商官方号在攻略类内容里的已验证样本，可借鉴其选题与结构。",
     "template": "标题「新手如何/怎么XX」，正文分步骤卡片讲解，结尾引导关注。",
-    "id": 17
+    "id": 5
   },
   {
-    "title": "股市小白必看，K线的常见形态❗️",
+    "title": "一文读懂“金叉”",
+    "platform": "小红书",
+    "author": "招商证券财经社牛养成记",
+    "viralScore": 88,
+    "likes": 2468,
+    "collects": 1727,
+    "category": "科普",
+    "bizLine": "投教",
+    "tags": [
+      "招商证券财经社牛养成记",
+      "科普"
+    ],
+    "link": "https://www.xiaohongshu.com/explore/69730d87000000000c036ce8",
+    "analysis": "招商证券财经社牛养成记用「读懂」切入，点赞2468，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
+    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
+    "id": 6
+  },
+  {
+    "title": "第5弹｜我就是有办法让你们开心！",
+    "platform": "小红书",
+    "author": "招商证券财经社牛养成记",
+    "viralScore": 88,
+    "likes": 2301,
+    "collects": 1610,
+    "category": "科普",
+    "bizLine": "投教",
+    "tags": [
+      "招商证券财经社牛养成记",
+      "科普"
+    ],
+    "link": "https://www.xiaohongshu.com/explore/67249222000000001b02e64f",
+    "analysis": "招商证券财经社牛养成记用「科普」切入，点赞2301，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
+    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
+    "id": 7
+  },
+  {
+    "title": "快速看懂什么是物理AI",
+    "platform": "小红书",
+    "author": "国金证券",
+    "viralScore": 88,
+    "likes": 2049,
+    "collects": 1434,
+    "category": "科普",
+    "bizLine": "投教",
+    "tags": [
+      "国金证券",
+      "科普"
+    ],
+    "link": "https://www.xiaohongshu.com/explore/6a0d4f610000000006035be1",
+    "analysis": "国金证券用「看懂」切入，点赞2049，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
+    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
+    "id": 8
+  },
+  {
+    "title": "AI制药，到底是在制造什么？",
+    "platform": "小红书",
+    "author": "国金证券",
+    "viralScore": 88,
+    "likes": 2023,
+    "collects": 1416,
+    "category": "科普",
+    "bizLine": "投教",
+    "tags": [
+      "国金证券",
+      "科普"
+    ],
+    "link": "https://www.xiaohongshu.com/explore/6a8aa65700000000250068c8",
+    "analysis": "国金证券用「科普」切入，点赞2023，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
+    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
+    "id": 9
+  },
+  {
+    "title": "上班族理财的好处，你知道几个？",
+    "platform": "小红书",
+    "author": "国金证券",
+    "viralScore": 88,
+    "likes": 1959,
+    "collects": 1371,
+    "category": "科普",
+    "bizLine": "投教",
+    "tags": [
+      "国金证券",
+      "科普"
+    ],
+    "link": "https://www.xiaohongshu.com/explore/6ad9ee72000000002b02b6f9",
+    "analysis": "国金证券用「科普」切入，点赞1959，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
+    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
+    "id": 10
+  },
+  {
+    "title": "A股量价关系！不能只看涨跌，成交量很关键",
+    "platform": "小红书",
+    "author": "国金证券",
+    "viralScore": 88,
+    "likes": 1890,
+    "collects": 1323,
+    "category": "数据卡片",
+    "bizLine": "投教",
+    "tags": [
+      "国金证券",
+      "数据卡片"
+    ],
+    "link": "https://www.xiaohongshu.com/explore/6abb6ef0000000000a021e54",
+    "analysis": "国金证券用「数据卡片」切入，点赞1890，是券商官方号在数据卡片类内容里的已验证样本，可借鉴其选题与结构。",
+    "template": "标题「XX日历/数据盘点」，图表化呈现，做成可收藏卡片。",
+    "id": 11
+  },
+  {
+    "title": "什么是三种“油价”？",
+    "platform": "小红书",
+    "author": "招商证券财经社牛养成记",
+    "viralScore": 88,
+    "likes": 1793,
+    "collects": 1255,
+    "category": "科普",
+    "bizLine": "投教",
+    "tags": [
+      "招商证券财经社牛养成记",
+      "科普"
+    ],
+    "link": "https://www.xiaohongshu.com/explore/69eb0af80000000019025c01",
+    "analysis": "招商证券财经社牛养成记用「科普」切入，点赞1793，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
+    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
+    "id": 12
+  },
+  {
+    "title": "我将辞职在家全职研究大a古文今译系统",
+    "platform": "小红书",
+    "author": "东方财富",
+    "viralScore": 84,
+    "likes": 1076,
+    "collects": 753,
+    "category": "科普",
+    "bizLine": "投教",
+    "tags": [
+      "东方财富",
+      "科普"
+    ],
+    "link": "https://www.xiaohongshu.com/explore/69a159bd00000000230385dc",
+    "analysis": "东方财富用「科普」切入，点赞1076，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
+    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
+    "id": 13
+  },
+  {
+    "title": "建议收藏！交易员必看的5部经典书籍",
     "platform": "小红书",
     "author": "同花顺研习社",
-    "viralScore": 92,
-    "likes": 3179,
-    "collects": 2225,
+    "viralScore": 84,
+    "likes": 1059,
+    "collects": 741,
     "category": "攻略",
     "bizLine": "投教",
     "tags": [
       "同花顺研习社",
       "攻略"
     ],
-    "link": "https://www.xiaohongshu.com/explore/68ea1cda000000000401063a",
-    "analysis": "同花顺研习社用「必看」切入，点赞3179，是券商官方号在攻略类内容里的已验证样本，可借鉴其选题与结构。",
+    "link": "https://www.xiaohongshu.com/explore/6a28080a0000000021015ae1",
+    "analysis": "同花顺研习社用「必看」切入，点赞1059，是券商官方号在攻略类内容里的已验证样本，可借鉴其选题与结构。",
     "template": "标题「新手如何/怎么XX」，正文分步骤卡片讲解，结尾引导关注。",
+    "id": 14
+  },
+  {
+    "title": "我最喜欢的同花顺APP五大功能",
+    "platform": "小红书",
+    "author": "同花顺研习社",
+    "viralScore": 84,
+    "likes": 1002,
+    "collects": 701,
+    "category": "教程",
+    "bizLine": "投教",
+    "tags": [
+      "同花顺研习社",
+      "教程"
+    ],
+    "link": "https://www.xiaohongshu.com/explore/6a30bb69000000002003b07e",
+    "analysis": "同花顺研习社用「教程」切入，点赞1002，是券商官方号在教程类内容里的已验证样本，可借鉴其选题与结构。",
+    "template": "标题「XX手把手教程」，分步骤截图+标注，操作导向。",
+    "id": 15
+  },
+  {
+    "title": "当你炒股赚了钱一切都有迹可循",
+    "platform": "小红书",
+    "author": "同花顺研习社",
+    "viralScore": 84,
+    "likes": 953,
+    "collects": 667,
+    "category": "科普",
+    "bizLine": "投教",
+    "tags": [
+      "同花顺研习社",
+      "科普"
+    ],
+    "link": "https://www.xiaohongshu.com/explore/6a01324e0000000008025203",
+    "analysis": "同花顺研习社用「科普」切入，点赞953，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
+    "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
+    "id": 16
+  },
+  {
+    "title": "炒股人怎么能没有自己的负鼠表情包！",
+    "platform": "小红书",
+    "author": "东方财富",
+    "viralScore": 84,
+    "likes": 947,
+    "collects": 662,
+    "category": "攻略",
+    "bizLine": "投教",
+    "tags": [
+      "东方财富",
+      "攻略"
+    ],
+    "link": "https://www.xiaohongshu.com/explore/6a0c1c7b0000000036000daa",
+    "analysis": "东方财富用「攻略」切入，点赞947，是券商官方号在攻略类内容里的已验证样本，可借鉴其选题与结构。",
+    "template": "标题「新手如何/怎么XX」，正文分步骤卡片讲解，结尾引导关注。",
+    "id": 17
+  },
+  {
+    "title": "🔥半导体12大材料相关龙头梳理！",
+    "platform": "小红书",
+    "author": "江海证券小白鲸",
+    "viralScore": 84,
+    "likes": 922,
+    "collects": 645,
+    "category": "合集榜单",
+    "bizLine": "投教",
+    "tags": [
+      "江海证券小白鲸",
+      "合集榜单"
+    ],
+    "link": "https://www.xiaohongshu.com/explore/69fc73bd0000000038036a39",
+    "analysis": "江海证券小白鲸用「龙头」切入，点赞922，是券商官方号在合集榜单类内容里的已验证样本，可借鉴其选题与结构。",
+    "template": "标题「XX赛道N大龙头/榜单」，正文按「赛道逻辑→清单→核心数据」做成可收藏清单。",
     "id": 18
   },
   {
-    "title": "突然发现要和喜欢炒股的人当朋友",
+    "title": "炒股时遇到的几种人belike：",
     "platform": "小红书",
     "author": "东方财富",
-    "viralScore": 88,
-    "likes": 1678,
-    "collects": 1174,
+    "viralScore": 84,
+    "likes": 883,
+    "collects": 618,
     "category": "科普",
     "bizLine": "投教",
     "tags": [
       "东方财富",
       "科普"
     ],
-    "link": "https://www.xiaohongshu.com/explore/699ebe0600000000230394d7",
-    "analysis": "东方财富用「科普」切入，点赞1678，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
+    "link": "https://www.xiaohongshu.com/explore/69b13729000000002602d944",
+    "analysis": "东方财富用「科普」切入，点赞883，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
     "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
     "id": 19
   },
   {
-    "title": "不算不知道👀一算吓一跳 低佣到底能省多少❓",
+    "title": "2分钟带你看懂，什么是换手率",
     "platform": "小红书",
-    "author": "东方财富证券",
-    "viralScore": 84,
-    "likes": 944,
-    "collects": 660,
+    "author": "同花顺研习社",
+    "viralScore": 80,
+    "likes": 704,
+    "collects": 492,
     "category": "科普",
     "bizLine": "投教",
     "tags": [
-      "东方财富证券",
+      "同花顺研习社",
       "科普"
     ],
-    "link": "https://www.xiaohongshu.com/explore/6732f872000000001b02bc7a",
-    "analysis": "东方财富证券用「科普」切入，点赞944，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
+    "link": "https://www.xiaohongshu.com/explore/69b3e24b000000001f00434b",
+    "analysis": "同花顺研习社用「看懂」切入，点赞704，是券商官方号在科普类内容里的已验证样本，可借鉴其选题与结构。",
     "template": "标题「一分钟搞懂/大白话看懂XX」，正文「是什么→为什么→怎么看」三段式，配一张图。",
     "id": 20
   }
