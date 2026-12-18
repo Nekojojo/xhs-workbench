@@ -1,9 +1,9 @@
-/* 2026-12-17 real-time data */
+/* 2026-12-18 real-time data */
 var hotspots = [
  {
-  "title": "QDII基金限额频繁调整 部分基金降至个位数",
-  "link": "https://finance.eastmoney.com/a/202612173957307183.html",
-  "published": "2026-12-17 07:20:12",
+  "title": "最高近40%！跨境ETF溢价“高烧不退”，基金公司集体提醒",
+  "link": "https://finance.eastmoney.com/a/202612173958263811.html",
+  "published": "2026-12-18 00:56:25",
   "biz": "投教",
   "source": "东方财富妙想",
   "mx": true,
@@ -15,15 +15,15 @@ var hotspots = [
   ],
   "heat": 0,
   "titles": [
-   "定投扣款变少，先翻哪份公告？",
-   "限额调整后核对这三行"
+   "跨境ETF的两张价格标签怎么看",
+   "同一只基金为什么看到两个价格"
   ],
-  "framework": "教程｜一张虚拟扣款单连到公告三处高亮"
+  "framework": "教程｜并排标出价格、净值与时间戳"
  },
  {
-  "title": "社保基金托管人纳入非银机构 头部信托、实力派券商跃跃欲试",
-  "link": "https://finance.eastmoney.com/a/202612173957252523.html",
-  "published": "2026-12-17 01:58:04",
+  "title": "别被“清零”带节奏，缴存个人养老金不必跟风",
+  "link": "https://finance.eastmoney.com/a/202612183958824389.html",
+  "published": "2026-12-18 09:34:00",
   "biz": "投教",
   "source": "东方财富妙想",
   "mx": true,
@@ -35,35 +35,35 @@ var hotspots = [
   ],
   "heat": 0,
   "titles": [
-   "谁在替基金看管资产？",
-   "把两个相似的机构名放回原位"
+   "养老金年底清零，先问清零的是哪一项",
+   "年度额度和账户余额分开看"
   ],
-  "framework": "科普｜左右两张工牌分列管理与托管职责"
+  "framework": "避坑｜双栏标注年度记录与余额"
  },
  {
-  "title": "稳市场 强监管 促发展 沪深北交易所明确2027年工作方向",
-  "link": "https://finance.eastmoney.com/a/202612173957265752.html",
-  "published": "2026-12-17 04:18:33",
+  "title": "11月份证券类App月活止跌回升",
+  "source": "证券日报",
+  "link": "https://finance.eastmoney.com/a/202612183958314188.html",
+  "published": "2026-12-18 00:17:00",
+  "mx": false,
   "biz": "投教",
-  "source": "东方财富妙想",
-  "mx": true,
-  "sample": "妙想实采",
+  "sample": "公开资讯",
   "id": 3,
   "tier": "一级",
   "tags": [
-   "东方财富妙想"
+   "证券日报"
   ],
   "heat": 0,
   "titles": [
-   "明年的工作方向，今天就执行吗？",
-   "一张时间轴辨认规则进度"
+   "月活人数等于交易人数吗",
+   "打开过应用就算交易过吗"
   ],
-  "framework": "避坑｜三张文件卡按发布、征求意见、实施日期排列"
+  "framework": "数据卡片｜三格卡标注设备、用户、交易"
  },
  {
-  "title": "央行今日进行2625亿元人民币隔夜逆回购操作",
-  "link": "https://finance.eastmoney.com/a/202612173957564384.html",
-  "published": "2026-12-17 09:21:59",
+  "title": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
+  "link": "https://finance.eastmoney.com/a/202612183958626431.html",
+  "published": "2026-12-18 08:55:18",
   "biz": "投教",
   "source": "东方财富妙想",
   "mx": true,
@@ -75,14 +75,15 @@ var hotspots = [
   ],
   "heat": 0,
   "titles": [
-   "隔夜操作金额与净投放差在哪"
+   "标准体系指南发布后，怎么查具体标准",
+   "一份指南能证明产品达标吗"
   ],
-  "framework": "科普｜隔夜操作金额与净投放差在哪"
+  "framework": "攻略｜画出指南到具体标准的查找路径"
  },
  {
-  "title": "两市ETF融资余额减少1.90亿元",
-  "link": "https://finance.eastmoney.com/a/202612173957611972.html",
-  "published": "2026-12-17 09:24:00",
+  "title": "多只细分行业ETF相继成立 进一步丰富投资者资产配置选择",
+  "link": "https://finance.eastmoney.com/a/202612183958313593.html",
+  "published": "2026-12-18 00:17:00",
   "biz": "投教",
   "source": "东方财富妙想",
   "mx": true,
@@ -94,52 +95,55 @@ var hotspots = [
   ],
   "heat": 0,
   "titles": [
-   "融资余额为什么不能当成交额"
+   "名字相近的行业ETF，差异从哪里找",
+   "两个行业名称相似，先对哪一行"
   ],
-  "framework": "科普｜融资余额为什么不能当成交额"
+  "framework": "教程｜两份产品资料并排圈出指数代码"
  },
  {
-  "title": "两市ETF融券余额连续4日减少",
-  "link": "https://finance.eastmoney.com/a/202612173957614119.html",
-  "published": "2026-12-17 09:24:00",
+  "title": "首入指数样本 商业不动产REITs踏出“重要一步”",
+  "source": "上海证券报",
+  "link": "https://finance.eastmoney.com/a/202612183958317522.html",
+  "published": "2026-12-18 02:06:39",
+  "mx": false,
   "biz": "投教",
-  "source": "东方财富妙想",
-  "mx": true,
-  "sample": "妙想实采",
+  "sample": "公开资讯",
   "id": 6,
   "tier": "一级",
   "tags": [
-   "东方财富妙想"
+   "上海证券报"
   ],
   "heat": 0,
   "titles": [
-   "融券余额连续变化能解释什么"
+   "纳入指数和调入组合隔几步",
+   "指数名单里出现了新成员"
   ],
-  "framework": "科普｜融券余额连续变化能解释什么"
+  "framework": "科普｜时间轴标出公告日与生效日"
  },
  {
-  "title": "27年职业生涯谢幕！华夏基金副总经理郑煜退休：一位“长期主义”老将的离场与基金行业代际更替",
-  "link": "https://finance.eastmoney.com/a/202612173957832523.html",
-  "published": "2026-12-17 12:30:51",
+  "title": "多只新发基金调整募集期限；华夏基金郑煜离任副总经理",
+  "source": "每日经济新闻",
+  "link": "https://finance.eastmoney.com/a/202612183958552360.html",
+  "published": "2026-12-18 08:00:05",
+  "mx": false,
   "biz": "投教",
-  "source": "东方财富妙想",
-  "mx": true,
-  "sample": "妙想实采",
+  "sample": "公开资讯",
   "id": 7,
   "tier": "一级",
   "tags": [
-   "东方财富妙想"
+   "每日经济新闻"
   ],
   "heat": 0,
   "titles": [
-   "高管离任怎样核实产品经理名单"
+   "募集时间改了，旧日历怎么更新",
+   "收藏的募集日历还有效吗"
   ],
-  "framework": "科普｜高管离任怎样核实产品经理名单"
+  "framework": "攻略｜把旧日期划线并标注新公告编号"
  },
  {
-  "title": "资金风向标 | 两融余额微降9.89亿元 源杰科技获融资净买入5.17亿元",
-  "link": "https://finance.eastmoney.com/a/202612173957730889.html",
-  "published": "2026-12-17 09:55:13",
+  "title": "债市早参12月18日|银行金融债发行利率再创新低；全国多地拟适时研究出台支持房地产政策",
+  "link": "https://finance.eastmoney.com/a/202612183958606520.html",
+  "published": "2026-12-18 08:48:00",
   "biz": "投教",
   "source": "东方财富妙想",
   "mx": true,
@@ -151,17 +155,18 @@ var hotspots = [
   ],
   "heat": 0,
   "titles": [
-   "净买入和余额变化用的是同一把尺吗"
+   "银行发的债和银行存款怎么分",
+   "同一家银行出现两种利率"
   ],
-  "framework": "科普｜净买入和余额变化用的是同一把尺吗"
+  "framework": "科普｜产品性质、期限、利率三栏卡片"
  },
  {
-  "title": "第二批个人养老金“固收+”基金陆续登场",
-  "source": "东方财富妙想",
-  "link": "https://finance.eastmoney.com/a/202612173957250681.html",
-  "published": "2026-12-17 01:15:00",
-  "mx": true,
+  "title": "两市ETF融资余额增加3.86亿元",
+  "link": "https://finance.eastmoney.com/a/202612183958824491.html",
+  "published": "2026-12-18 09:28:00",
   "biz": "投教",
+  "source": "东方财富妙想",
+  "mx": true,
   "sample": "妙想实采",
   "id": 9,
   "tier": "二级",
@@ -170,18 +175,17 @@ var hotspots = [
   ],
   "heat": 0,
   "titles": [
-   "固收后面那个加号，装了什么？",
-   "养老基金资料里的三处线索"
+   "融资余额变动看哪个时点"
   ],
-  "framework": "攻略｜投资范围、期末持仓、持有条件三张便签"
+  "framework": "科普｜融资余额变动看哪个时点"
  },
  {
-  "title": "科创板两融余额2865.14亿元 较上一交易日环比减少13.51亿元",
-  "source": "东方财富妙想",
-  "link": "https://finance.eastmoney.com/a/202612173957610949.html",
-  "published": "2026-12-17 09:24:00",
-  "mx": true,
+  "title": "北交所两融余额73.90亿元 较上一日减少3466.73万元",
+  "link": "https://finance.eastmoney.com/a/202612183958820058.html",
+  "published": "2026-12-18 09:28:00",
   "biz": "投教",
+  "source": "东方财富妙想",
+  "mx": true,
   "sample": "妙想实采",
   "id": 10,
   "tier": "二级",
@@ -190,29 +194,123 @@ var hotspots = [
   ],
   "heat": 0,
   "titles": [
-   "科创板两融数据的统计边界"
+   "北交所数据能代表全市场吗"
   ],
-  "framework": "科普｜科创板两融数据的统计边界"
+  "framework": "科普｜北交所数据能代表全市场吗"
  },
  {
-  "title": "广发证券、银河证券终止11只ETF做市服务，涉及多家头部公募",
-  "source": "红星资本局",
-  "link": "https://finance.eastmoney.com/a/202612163956979877.html",
-  "published": "2026-12-16 17:46:14",
-  "mx": false,
+  "title": "央行今日进行2465亿元人民币隔夜逆回购操作",
+  "link": "https://finance.eastmoney.com/a/202612183958801844.html",
+  "published": "2026-12-18 09:21:14",
   "biz": "投教",
-  "sample": "公开资讯",
+  "source": "东方财富妙想",
+  "mx": true,
+  "sample": "妙想实采",
   "id": 11,
   "tier": "二级",
   "tags": [
-   "红星资本局"
+   "东方财富妙想"
   ],
   "heat": 0,
   "titles": [
-   "做市商退出，ETF也要退出吗？",
-   "两份公告里的主语差在哪"
+   "隔夜操作的期限从哪天数"
   ],
-  "framework": "科普｜公告标题圈出主体、动作、基金代码"
+  "framework": "科普｜隔夜操作的期限从哪天数"
+ },
+ {
+  "title": "美光财报会实录：多重因素扰动需求 但未来两年存储仍将供不应求",
+  "link": "https://finance.eastmoney.com/a/202612183958768732.html",
+  "published": "2026-12-18 09:15:02",
+  "biz": "投教",
+  "source": "东方财富妙想",
+  "mx": true,
+  "sample": "妙想实采",
+  "id": 12,
+  "tier": "二级",
+  "tags": [
+   "东方财富妙想"
+  ],
+  "heat": 0,
+  "titles": [
+   "财报会上的预测和已实现数字怎么分"
+  ],
+  "framework": "科普｜财报会上的预测和已实现数字怎么分"
+ },
+ {
+  "title": "资金风向标 | 12月17日两融余额增加28.14亿元 电子行业获融资净买入居首",
+  "link": "https://finance.eastmoney.com/a/202612183958828960.html",
+  "published": "2026-12-18 09:41:35",
+  "biz": "投教",
+  "source": "东方财富妙想",
+  "mx": true,
+  "sample": "妙想实采",
+  "id": 13,
+  "tier": "二级",
+  "tags": [
+   "东方财富妙想"
+  ],
+  "heat": 0,
+  "titles": [
+   "全市场两融数据怎么核对统计日"
+  ],
+  "framework": "科普｜全市场两融数据怎么核对统计日"
+ },
+ {
+  "title": "5.46万亿ETF市场，迎来外资巨头进场",
+  "source": "中国基金报",
+  "link": "https://finance.eastmoney.com/a/202612183958840249.html",
+  "published": "2026-12-18 10:01:38",
+  "mx": false,
+  "biz": "投教",
+  "sample": "公开资讯",
+  "id": 14,
+  "tier": "二级",
+  "tags": [
+   "中国基金报"
+  ],
+  "heat": 0,
+  "titles": [
+   "新机构进入市场，先查它扮演的角色"
+  ],
+  "framework": "科普｜新机构进入市场，先查它扮演的角色"
+ },
+ {
+  "title": "川发引导基金等成立文化和科技融合发展基金",
+  "source": "人民财讯",
+  "link": "https://finance.eastmoney.com/a/202612183958847053.html",
+  "published": "2026-12-18 10:13:18",
+  "mx": false,
+  "biz": "投教",
+  "sample": "公开资讯",
+  "id": 15,
+  "tier": "二级",
+  "tags": [
+   "人民财讯"
+  ],
+  "heat": 0,
+  "titles": [
+   "文化科技基金成立，认缴和实缴有何区别"
+  ],
+  "framework": "科普｜文化科技基金成立，认缴和实缴有何区别"
+ },
+ {
+  "title": "瑞达基金新任总经理陈乐到任",
+  "source": "界面新闻",
+  "link": "https://finance.eastmoney.com/a/202612183958813756.html",
+  "published": "2026-12-18 09:19:11",
+  "mx": false,
+  "biz": "投教",
+  "sample": "公开资讯",
+  "id": 16,
+  "tier": "二级",
+  "tags": [
+   "界面新闻"
+  ],
+  "heat": 0,
+  "titles": [
+   "基金公司换总经理，谁在管产品"
+  ],
+  "framework": "科普｜基金公司换总经理，谁在管产品"
  },
  {
   "title": "“大V”退场，员工“上岗”，基金公司电商卖基金，打法变了",
@@ -222,310 +320,212 @@ var hotspots = [
   "mx": false,
   "biz": "投教",
   "sample": "公开资讯",
-  "id": 12,
+  "id": 17,
   "tier": "二级",
   "tags": [
    "中国证券报"
   ],
   "heat": 0,
   "titles": [
-   "直播间里那张工牌，怎么核实？",
-   "听基金直播前先查三件事"
+   "直播间出镜人身份核查清单"
   ],
-  "framework": "避坑｜直播头像、机构官网、客服三格核验图"
+  "framework": "科普｜直播间出镜人身份核查清单"
  },
  {
-  "title": "12月16日参与两融交易的投资者数量为35.38万名，环比增加1.35万名",
-  "source": "证券时报网",
-  "link": "https://finance.eastmoney.com/a/202612173957799564.html",
-  "published": "2026-12-17 10:58:00",
-  "mx": false,
-  "biz": "投教",
-  "sample": "公开资讯",
-  "id": 13,
-  "tier": "二级",
-  "tags": [
-   "证券时报网"
-  ],
-  "heat": 0,
-  "titles": [
-   "两融人数这张表，哪一行是当天？",
-   "35.38万人到底数了谁"
-  ],
-  "framework": "数据卡片｜日历页放当日人数，旁列统计范围和单位"
- },
- {
-  "title": "上市券商有序推进中期分红",
-  "source": "证券日报",
-  "link": "https://finance.eastmoney.com/a/202612153955955816.html",
-  "published": "2026-12-15 19:04:00",
-  "mx": false,
-  "biz": "投教",
-  "sample": "公开资讯",
-  "id": 14,
-  "tier": "二级",
-  "tags": [
-   "证券日报"
-  ],
-  "heat": 0,
-  "titles": [
-   "分红公告里，哪一天才查到账？",
-   "把中期分红抄进三格日历"
-  ],
-  "framework": "教程｜三格日历连接账户资金流水"
- },
- {
-  "title": "山西证券：换领经营证券期货业务许可证",
-  "source": "财联社",
-  "link": "https://finance.eastmoney.com/a/202612153955973026.html",
-  "published": "2026-12-15 20:19:05",
-  "mx": false,
-  "biz": "投教",
-  "sample": "公开资讯",
-  "id": 15,
-  "tier": "二级",
-  "tags": [
-   "财联社"
-  ],
-  "heat": 0,
-  "titles": [
-   "许可证换发前后对照表"
-  ],
-  "framework": "科普｜许可证换发前后对照表"
- },
- {
-  "title": "连续5周超40只！公募基金年末集中发行科技主题基金",
-  "source": "深圳商报·读创",
-  "link": "https://finance.eastmoney.com/a/202612173957871457.html",
-  "published": "2026-12-17 14:32:22",
-  "mx": false,
-  "biz": "投教",
-  "sample": "公开资讯",
-  "id": 16,
-  "tier": "二级",
-  "tags": [
-   "深圳商报·读创"
-  ],
-  "heat": 0,
-  "titles": [
-   "发行数量与募集规模分开读"
-  ],
-  "framework": "科普｜发行数量与募集规模分开读"
- },
- {
-  "title": "东吴证券：发行20亿元短期融资券",
-  "source": "中证网",
-  "link": "https://finance.eastmoney.com/a/202612173957817564.html",
-  "published": "2026-12-17 11:21:10",
-  "mx": false,
-  "biz": "投教",
-  "sample": "公开资讯",
-  "id": 17,
-  "tier": "二级",
-  "tags": [
-   "中证网"
-  ],
-  "heat": 0,
-  "titles": [
-   "谁在发行短期融资券"
-  ],
-  "framework": "科普｜谁在发行短期融资券"
- },
- {
-  "title": "688652，被ETF举牌",
-  "source": "每日经济新闻",
-  "link": "https://finance.eastmoney.com/a/202612163957077684.html",
-  "published": "2026-12-16 20:58:21",
+  "title": "基金清盘潮持续！中银基金旗下4只基金月内面临清盘，三季度债基规模缩水近650亿，3只债基遭百亿赎回",
+  "source": "时代周报",
+  "link": "https://finance.eastmoney.com/a/202612173958180450.html",
+  "published": "2026-12-17 20:30:04",
   "mx": false,
   "biz": "投教",
   "sample": "公开资讯",
   "id": 18,
   "tier": "二级",
   "tags": [
-   "每日经济新闻"
+   "时代周报"
   ],
   "heat": 0,
   "titles": [
-   "从权益变动报告看持有人"
+   "清盘提示和终止公告先读哪份"
   ],
-  "framework": "科普｜从权益变动报告看持有人"
+  "framework": "科普｜清盘提示和终止公告先读哪份"
  },
  {
-  "title": "江苏省产业并购基金和江苏高投建源股权投资基金揭牌",
-  "source": "人民财讯",
-  "link": "https://finance.eastmoney.com/a/202612173957489844.html",
-  "published": "2026-12-17 08:38:00",
+  "title": "100%→80%！融资保证金比例调整半月 两融余额增加近千亿",
+  "source": "券商中国",
+  "link": "https://finance.eastmoney.com/a/202612183958369285.html",
+  "published": "2026-12-18 07:15:00",
   "mx": false,
   "biz": "投教",
   "sample": "公开资讯",
   "id": 19,
   "tier": "二级",
   "tags": [
-   "人民财讯"
+   "券商中国"
   ],
   "heat": 0,
   "titles": [
-   "产业基金的目标规模怎么读"
+   "保证金比例要核对哪些适用条件"
   ],
-  "framework": "科普｜产业基金的目标规模怎么读"
+  "framework": "科普｜保证金比例要核对哪些适用条件"
  },
  {
-  "title": "中信证券远景能源机构间REITs挂牌上市 打通新能源资产证券化路径",
-  "source": "上海证券报·中国证券网",
-  "link": "https://finance.eastmoney.com/a/202612163957014155.html",
-  "published": "2026-12-16 19:44:14",
+  "title": "朗坤科技：可转债获恢复审核 此前因实控人陈建湘离婚权益变动中止",
+  "source": "南方财经网",
+  "link": "https://finance.eastmoney.com/a/202612183958823796.html",
+  "published": "2026-12-18 09:31:00",
   "mx": false,
   "biz": "投教",
   "sample": "公开资讯",
   "id": 20,
   "tier": "二级",
   "tags": [
-   "上海证券报·中国证券网"
+   "南方财经网"
   ],
   "heat": 0,
   "titles": [
-   "机构间产品的参与范围"
+   "审核恢复意味着什么"
   ],
-  "framework": "科普｜机构间产品的参与范围"
+  "framework": "科普｜审核恢复意味着什么"
  },
  {
-  "title": "算力REITs热潮下的冷思考：投入回报验证尚需时日",
-  "source": "新华财经",
-  "link": "https://finance.eastmoney.com/a/202612173957762134.html",
-  "published": "2026-12-17 11:25:58",
+  "title": "金盘科技：“金05转债”的可转债付息债权登记日为2026年12月24日",
+  "source": "证券日报",
+  "link": "https://finance.eastmoney.com/a/202612173958125748.html",
+  "published": "2026-12-17 20:15:00",
   "mx": false,
   "biz": "投教",
   "sample": "公开资讯",
   "id": 21,
   "tier": "二级",
   "tags": [
-   "新华财经"
+   "证券日报"
   ],
   "heat": 0,
   "titles": [
-   "算力项目现金流要问哪三件事"
+   "转债付息日历上圈出哪两天"
   ],
-  "framework": "科普｜算力项目现金流要问哪三件事"
+  "framework": "科普｜转债付息日历上圈出哪两天"
  },
  {
-  "title": "四川成渝百亿元类REITs项目获批 探索国企存量资产盘活新路径",
-  "source": "中国证券报·中证网",
-  "link": "https://finance.eastmoney.com/a/202612173957847979.html",
-  "published": "2026-12-17 13:21:00",
+  "title": "农批市场也能做REITs了，湖州首单如何跑通？",
+  "source": "21世纪经济报道",
+  "link": "https://finance.eastmoney.com/a/202612153955931064.html",
+  "published": "2026-12-15 19:23:25",
   "mx": false,
   "biz": "投教",
   "sample": "公开资讯",
   "id": 22,
   "tier": "二级",
   "tags": [
-   "中国证券报·中证网"
+   "21世纪经济报道"
   ],
   "heat": 0,
   "titles": [
-   "类REITs名称里的一个字"
+   "农批市场项目收入从哪来"
   ],
-  "framework": "科普｜类REITs名称里的一个字"
+  "framework": "科普｜农批市场项目收入从哪来"
  },
  {
-  "title": "人民银行报告：城乡居民购买投资理财产品的比例上升，个人养老金产品供给力度加大",
-  "source": "北京商报",
-  "link": "https://finance.eastmoney.com/a/202612153955899369.html",
-  "published": "2026-12-15 18:52:21",
+  "title": "扎堆布局北交所做市 中小券商如何突围？",
+  "source": "国际金融报",
+  "link": "https://finance.eastmoney.com/a/202612163957133893.html",
+  "published": "2026-12-16 21:47:00",
   "mx": false,
   "biz": "投教",
   "sample": "公开资讯",
   "id": 23,
   "tier": "二级",
   "tags": [
-   "北京商报"
+   "国际金融报"
   ],
   "heat": 0,
   "titles": [
-   "居民理财占比的分母是谁"
+   "做市业务公告里怎样查服务范围"
   ],
-  "framework": "科普｜居民理财占比的分母是谁"
+  "framework": "科普｜做市业务公告里怎样查服务范围"
  },
  {
-  "title": "券商核心系统信创改造提速 金融IT厂商竞逐“全栈”方案",
-  "source": "中国经营报",
-  "link": "https://finance.eastmoney.com/a/202612173957816379.html",
-  "published": "2026-12-17 12:02:29",
+  "title": "千禾味业：拟使用不超过20.00亿元的闲置自有资金购买国债逆回购",
+  "source": "每日经济新闻",
+  "link": "https://finance.eastmoney.com/a/202612163957066667.html",
+  "published": "2026-12-16 20:44:59",
   "mx": false,
   "biz": "投教",
   "sample": "公开资讯",
   "id": 24,
   "tier": "二级",
   "tags": [
-   "中国经营报"
+   "每日经济新闻"
   ],
   "heat": 0,
   "titles": [
-   "系统升级时怎样保留委托记录"
+   "公司资金管理额度和实际使用金额"
   ],
-  "framework": "科普｜系统升级时怎样保留委托记录"
+  "framework": "科普｜公司资金管理额度和实际使用金额"
  },
  {
-  "title": "千禾味业使用闲置自有资金购买3笔14天期国债逆回购，每笔5000万元",
-  "source": "财中社",
-  "link": "https://finance.eastmoney.com/a/202612163956995082.html",
-  "published": "2026-12-16 19:07:00",
+  "title": "珂玛科技：筹划发行股份及可转债等购买资产 股票及可转债继续停牌",
+  "source": "证券日报",
+  "link": "https://finance.eastmoney.com/a/202612173958123654.html",
+  "published": "2026-12-17 20:05:00",
   "mx": false,
   "biz": "投教",
   "sample": "公开资讯",
   "id": 25,
   "tier": "常青",
   "tags": [
-   "财中社"
+   "证券日报"
   ],
   "heat": 0,
   "titles": [
-   "逆回购期限从哪一天算"
+   "筹划购买资产还要等哪些文件"
   ],
-  "framework": "科普｜逆回购期限从哪一天算"
+  "framework": "科普｜筹划购买资产还要等哪些文件"
  },
  {
-  "title": "公募REITs首入社保基金投资范围 共用40%权益类比例上限",
-  "source": "中国经营报",
-  "link": "https://finance.eastmoney.com/a/202612153955722076.html",
-  "published": "2026-12-16 00:39:00",
+  "title": "中谷物流公开发行可转债申请审核状态变更为提交注册",
+  "source": "证券时报网",
+  "link": "https://finance.eastmoney.com/a/202612173957729512.html",
+  "published": "2026-12-17 09:45:00",
   "mx": false,
   "biz": "投教",
   "sample": "公开资讯",
   "id": 26,
   "tier": "常青",
   "tags": [
-   "中国经营报"
+   "证券时报网"
   ],
   "heat": 0,
   "titles": [
-   "投资范围和实际持仓隔几步"
+   "提交注册后怎样查最新进度"
   ],
-  "framework": "科普｜投资范围和实际持仓隔几步"
+  "framework": "科普｜提交注册后怎样查最新进度"
  },
  {
-  "title": "香港基金与家办税制再修订 退休基金、捐款基金纳入免税适用范围",
-  "source": "21世纪经济报道",
-  "link": "https://finance.eastmoney.com/a/202612163957135374.html",
-  "published": "2026-12-16 19:13:41",
+  "title": "REITs风向标丨从新交所到上交所，砂之船打造商业 REIT 实践样本",
+  "source": "新华财经",
+  "link": "https://finance.eastmoney.com/a/202612163957000979.html",
+  "published": "2026-12-16 18:30:38",
   "mx": false,
   "biz": "投教",
   "sample": "公开资讯",
   "id": 27,
   "tier": "常青",
   "tags": [
-   "21世纪经济报道"
+   "新华财经"
   ],
   "heat": 0,
   "titles": [
-   "香港基金税制先辨适用主体"
+   "跨市场项目如何核对资产归属"
   ],
-  "framework": "科普｜香港基金税制先辨适用主体"
+  "framework": "科普｜跨市场项目如何核对资产归属"
  },
  {
   "source": "招商证券财经社牛养成记",
-  "title": "一分钟搞懂投资中的“鳄鱼效应”",
-  "likes": 135,
-  "link": "https://www.xiaohongshu.com/explore/6aa8e980000000001203ed4a",
+  "title": "一分钟搞懂“股票解禁”",
+  "likes": 214,
+  "link": "https://www.xiaohongshu.com/explore/6ab2384b000000003100e054",
   "published": "",
   "mx": false,
   "biz": "券商案例",
@@ -537,15 +537,16 @@ var hotspots = [
   ],
   "heat": 0,
   "titles": [
-   "鳄鱼效应里的沉没成本"
+   "解禁日能查到股东卖出数量吗",
+   "解禁公告里找不到成交量的原因"
   ],
-  "framework": "科普｜鳄鱼效应里的沉没成本"
+  "framework": "避坑｜左右对照可流通数量和实际变动"
  },
  {
-  "source": "中国银河证券股份有限公司深圳分公司",
-  "title": "新手如何看懂炒股界面（新手入门必看！！！）",
-  "likes": 106,
-  "link": "https://www.xiaohongshu.com/explore/6a46067a00000000210188d2",
+  "source": "招商证券财经社牛养成记",
+  "title": "一文读懂“鸟笼逻辑”",
+  "likes": 146,
+  "link": "https://www.xiaohongshu.com/explore/6aa0f4ff000000001001d9bd",
   "published": "",
   "mx": false,
   "biz": "券商案例",
@@ -553,20 +554,20 @@ var hotspots = [
   "id": 29,
   "tier": "常青",
   "tags": [
-   "中国银河证券股份有限公司深圳分公司"
+   "招商证券财经社牛养成记"
   ],
   "heat": 0,
   "titles": [
-   "行情页跳了一下，我成交了吗？",
-   "行情和成交记录分两屏看"
+   "为什么买了鸟笼就想买鸟",
+   "买了一个杯子，为什么又添了一桌配件"
   ],
-  "framework": "教程｜虚构代码的行情页与委托记录并排"
+  "framework": "合集｜三张情景卡串起购买、追加与复盘"
  },
  {
-  "source": "中信证券财富管家",
-  "title": "喜讯！中信证券正式入驻小红书!",
-  "likes": 6154,
-  "link": "https://www.xiaohongshu.com/explore/63907317000000001e03c51e",
+  "source": "招商证券财经社牛养成记",
+  "title": "一分钟搞懂“面值退市”",
+  "likes": 181,
+  "link": "https://www.xiaohongshu.com/explore/6a7ea785000000002403eeee",
   "published": "",
   "mx": false,
   "biz": "券商案例",
@@ -574,29 +575,28 @@ var hotspots = [
   "id": 30,
   "tier": "常青",
   "tags": [
-   "中信证券财富管家"
+   "招商证券财经社牛养成记"
   ],
   "heat": 0,
   "titles": [
-   "搜到两个券商号，哪个能问业务？",
-   "一条入驻帖的核验顺序"
+   "退市风险提示的时间线怎么画"
   ],
-  "framework": "攻略｜账号主页和官网渠道清单双栏对照"
+  "framework": "科普｜退市风险提示的时间线怎么画"
  }
 ];
 var topicPlans = [
  {
-  "name": "定投扣款变少，先翻哪份公告？",
-  "eduTopic": "定投扣款变少，先翻哪份公告？",
-  "hotTitle": "QDII基金限额频繁调整 部分基金降至个位数",
+  "name": "跨境ETF的两张价格标签怎么看",
+  "eduTopic": "跨境ETF的两张价格标签怎么看",
+  "hotTitle": "最高近40%！跨境ETF溢价“高烧不退”，基金公司集体提醒",
   "relatedHotId": 1,
-  "direction": "QDII限额频繁变化，扣款异常容易被误判为余额不足",
-  "framework": "教程｜一张虚拟扣款单连到公告三处高亮",
+  "direction": "帮读者分清成交时刻、估值时点和币种，避免只看标题下结论。",
+  "framework": "教程｜并排标出价格、净值与时间戳",
   "titles": [
-   "定投扣款变少，先翻哪份公告？",
-   "限额调整后核对这三行"
+   "跨境ETF的两张价格标签怎么看",
+   "同一只基金为什么看到两个价格"
   ],
-  "imgStyle": "一张虚拟扣款单连到公告三处高亮",
+  "imgStyle": "并排标出价格、净值与时间戳",
   "copyStyle": "投教图文",
   "eduCategory": "投教",
   "compliance": "待人工核对",
@@ -606,17 +606,17 @@ var topicPlans = [
   "time": "未排期"
  },
  {
-  "name": "谁在替基金看管资产？",
-  "eduTopic": "谁在替基金看管资产？",
-  "hotTitle": "社保基金托管人纳入非银机构 头部信托、实力派券商跃跃欲试",
+  "name": "养老金年底清零，先问清零的是哪一项",
+  "eduTopic": "养老金年底清零，先问清零的是哪一项",
+  "hotTitle": "别被“清零”带节奏，缴存个人养老金不必跟风",
   "relatedHotId": 2,
-  "direction": "社保基金托管范围的新闻容易让人混淆机构职责",
-  "framework": "科普｜左右两张工牌分列管理与托管职责",
+  "direction": "帮读者分清年度缴存口径和账户明细，避免只看标题下结论。",
+  "framework": "避坑｜双栏标注年度记录与余额",
   "titles": [
-   "谁在替基金看管资产？",
-   "把两个相似的机构名放回原位"
+   "养老金年底清零，先问清零的是哪一项",
+   "年度额度和账户余额分开看"
   ],
-  "imgStyle": "左右两张工牌分列管理与托管职责",
+  "imgStyle": "双栏标注年度记录与余额",
   "copyStyle": "投教图文",
   "eduCategory": "投教",
   "compliance": "待人工核对",
@@ -626,17 +626,17 @@ var topicPlans = [
   "time": "未排期"
  },
  {
-  "name": "明年的工作方向，今天就执行吗？",
-  "eduTopic": "明年的工作方向，今天就执行吗？",
-  "hotTitle": "稳市场 强监管 促发展 沪深北交易所明确2027年工作方向",
+  "name": "月活人数等于交易人数吗",
+  "eduTopic": "月活人数等于交易人数吗",
+  "hotTitle": "11月份证券类App月活止跌回升",
   "relatedHotId": 3,
-  "direction": "年度部署与生效通知容易被截图混传",
-  "framework": "避坑｜三张文件卡按发布、征求意见、实施日期排列",
+  "direction": "帮读者分清统计单位和活跃定义，避免只看标题下结论。",
+  "framework": "数据卡片｜三格卡标注设备、用户、交易",
   "titles": [
-   "明年的工作方向，今天就执行吗？",
-   "一张时间轴辨认规则进度"
+   "月活人数等于交易人数吗",
+   "打开过应用就算交易过吗"
   ],
-  "imgStyle": "三张文件卡按发布、征求意见、实施日期排列",
+  "imgStyle": "三格卡标注设备、用户、交易",
   "copyStyle": "投教图文",
   "eduCategory": "投教",
   "compliance": "待人工核对",
@@ -646,17 +646,17 @@ var topicPlans = [
   "time": "未排期"
  },
  {
-  "name": "固收后面那个加号，装了什么？",
-  "eduTopic": "固收后面那个加号，装了什么？",
-  "hotTitle": "第二批个人养老金“固收+”基金陆续登场",
-  "relatedHotId": 9,
-  "direction": "养老金产品扩容后需要识别波动来源",
-  "framework": "攻略｜投资范围、期末持仓、持有条件三张便签",
+  "name": "标准体系指南发布后，怎么查具体标准",
+  "eduTopic": "标准体系指南发布后，怎么查具体标准",
+  "hotTitle": "工信部等九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
+  "relatedHotId": 4,
+  "direction": "帮读者分清文件名称、标准编号和实施状态，避免只看标题下结论。",
+  "framework": "攻略｜画出指南到具体标准的查找路径",
   "titles": [
-   "固收后面那个加号，装了什么？",
-   "养老基金资料里的三处线索"
+   "标准体系指南发布后，怎么查具体标准",
+   "一份指南能证明产品达标吗"
   ],
-  "imgStyle": "投资范围、期末持仓、持有条件三张便签",
+  "imgStyle": "画出指南到具体标准的查找路径",
   "copyStyle": "投教图文",
   "eduCategory": "投教",
   "compliance": "待人工核对",
@@ -666,17 +666,17 @@ var topicPlans = [
   "time": "未排期"
  },
  {
-  "name": "做市商退出，ETF也要退出吗？",
-  "eduTopic": "做市商退出，ETF也要退出吗？",
-  "hotTitle": "广发证券、银河证券终止11只ETF做市服务，涉及多家头部公募",
-  "relatedHotId": 11,
-  "direction": "终止做市服务容易被理解成基金终止上市",
-  "framework": "科普｜公告标题圈出主体、动作、基金代码",
+  "name": "名字相近的行业ETF，差异从哪里找",
+  "eduTopic": "名字相近的行业ETF，差异从哪里找",
+  "hotTitle": "多只细分行业ETF相继成立 进一步丰富投资者资产配置选择",
+  "relatedHotId": 5,
+  "direction": "帮读者分清标的指数全称及样本规则，避免只看标题下结论。",
+  "framework": "教程｜两份产品资料并排圈出指数代码",
   "titles": [
-   "做市商退出，ETF也要退出吗？",
-   "两份公告里的主语差在哪"
+   "名字相近的行业ETF，差异从哪里找",
+   "两个行业名称相似，先对哪一行"
   ],
-  "imgStyle": "公告标题圈出主体、动作、基金代码",
+  "imgStyle": "两份产品资料并排圈出指数代码",
   "copyStyle": "投教图文",
   "eduCategory": "投教",
   "compliance": "待人工核对",
@@ -686,17 +686,17 @@ var topicPlans = [
   "time": "未排期"
  },
  {
-  "name": "直播间里那张工牌，怎么核实？",
-  "eduTopic": "直播间里那张工牌，怎么核实？",
-  "hotTitle": "“大V”退场，员工“上岗”，基金公司电商卖基金，打法变了",
-  "relatedHotId": 12,
-  "direction": "基金直播人员变化带来身份识别问题",
-  "framework": "避坑｜直播头像、机构官网、客服三格核验图",
+  "name": "纳入指数和调入组合隔几步",
+  "eduTopic": "纳入指数和调入组合隔几步",
+  "hotTitle": "首入指数样本 商业不动产REITs踏出“重要一步”",
+  "relatedHotId": 6,
+  "direction": "帮读者分清指数调整生效日期和产品报告期，避免只看标题下结论。",
+  "framework": "科普｜时间轴标出公告日与生效日",
   "titles": [
-   "直播间里那张工牌，怎么核实？",
-   "听基金直播前先查三件事"
+   "纳入指数和调入组合隔几步",
+   "指数名单里出现了新成员"
   ],
-  "imgStyle": "直播头像、机构官网、客服三格核验图",
+  "imgStyle": "时间轴标出公告日与生效日",
   "copyStyle": "投教图文",
   "eduCategory": "投教",
   "compliance": "待人工核对",
@@ -706,17 +706,17 @@ var topicPlans = [
   "time": "未排期"
  },
  {
-  "name": "两融人数这张表，哪一行是当天？",
-  "eduTopic": "两融人数这张表，哪一行是当天？",
-  "hotTitle": "12月16日参与两融交易的投资者数量为35.38万名，环比增加1.35万名",
-  "relatedHotId": 13,
-  "direction": "参与人数与存量人数口径不同",
-  "framework": "数据卡片｜日历页放当日人数，旁列统计范围和单位",
+  "name": "募集时间改了，旧日历怎么更新",
+  "eduTopic": "募集时间改了，旧日历怎么更新",
+  "hotTitle": "多只新发基金调整募集期限；华夏基金郑煜离任副总经理",
+  "relatedHotId": 7,
+  "direction": "帮读者分清产品份额类别、销售渠道及时间，避免只看标题下结论。",
+  "framework": "攻略｜把旧日期划线并标注新公告编号",
   "titles": [
-   "两融人数这张表，哪一行是当天？",
-   "35.38万人到底数了谁"
+   "募集时间改了，旧日历怎么更新",
+   "收藏的募集日历还有效吗"
   ],
-  "imgStyle": "日历页放当日人数，旁列统计范围和单位",
+  "imgStyle": "把旧日期划线并标注新公告编号",
   "copyStyle": "投教图文",
   "eduCategory": "投教",
   "compliance": "待人工核对",
@@ -726,17 +726,17 @@ var topicPlans = [
   "time": "未排期"
  },
  {
-  "name": "分红公告里，哪一天才查到账？",
-  "eduTopic": "分红公告里，哪一天才查到账？",
-  "hotTitle": "上市券商有序推进中期分红",
-  "relatedHotId": 14,
-  "direction": "中期分红集中，方案与实施日期容易混淆",
-  "framework": "教程｜三格日历连接账户资金流水",
+  "name": "银行发的债和银行存款怎么分",
+  "eduTopic": "银行发的债和银行存款怎么分",
+  "hotTitle": "债市早参12月18日|银行金融债发行利率再创新低；全国多地拟适时研究出台支持房地产政策",
+  "relatedHotId": 8,
+  "direction": "帮读者分清债券发行主体、期限及利率名称，避免只看标题下结论。",
+  "framework": "科普｜产品性质、期限、利率三栏卡片",
   "titles": [
-   "分红公告里，哪一天才查到账？",
-   "把中期分红抄进三格日历"
+   "银行发的债和银行存款怎么分",
+   "同一家银行出现两种利率"
   ],
-  "imgStyle": "三格日历连接账户资金流水",
+  "imgStyle": "产品性质、期限、利率三栏卡片",
   "copyStyle": "投教图文",
   "eduCategory": "投教",
   "compliance": "待人工核对",
@@ -746,17 +746,17 @@ var topicPlans = [
   "time": "未排期"
  },
  {
-  "name": "行情页跳了一下，我成交了吗？",
-  "eduTopic": "行情页跳了一下，我成交了吗？",
-  "hotTitle": "新手如何看懂炒股界面（新手入门必看！！！）",
-  "relatedHotId": 29,
-  "direction": "银河证券深圳分公司用界面入门切中读屏难点，改为模拟查单",
-  "framework": "教程｜虚构代码的行情页与委托记录并排",
+  "name": "解禁日能查到股东卖出数量吗",
+  "eduTopic": "解禁日能查到股东卖出数量吗",
+  "hotTitle": "一分钟搞懂“股票解禁”",
+  "relatedHotId": 28,
+  "direction": "帮读者分清解除限售日期与实际减持披露，避免只看标题下结论。",
+  "framework": "避坑｜左右对照可流通数量和实际变动",
   "titles": [
-   "行情页跳了一下，我成交了吗？",
-   "行情和成交记录分两屏看"
+   "解禁日能查到股东卖出数量吗",
+   "解禁公告里找不到成交量的原因"
   ],
-  "imgStyle": "虚构代码的行情页与委托记录并排",
+  "imgStyle": "左右对照可流通数量和实际变动",
   "copyStyle": "投教图文",
   "eduCategory": "券商案例",
   "compliance": "待人工核对",
@@ -766,17 +766,17 @@ var topicPlans = [
   "time": "未排期"
  },
  {
-  "name": "搜到两个券商号，哪个能问业务？",
-  "eduTopic": "搜到两个券商号，哪个能问业务？",
-  "hotTitle": "喜讯！中信证券正式入驻小红书!",
-  "relatedHotId": 30,
-  "direction": "中信证券入驻帖提供识别服务边界的场景",
-  "framework": "攻略｜账号主页和官网渠道清单双栏对照",
+  "name": "为什么买了鸟笼就想买鸟",
+  "eduTopic": "为什么买了鸟笼就想买鸟",
+  "hotTitle": "一文读懂“鸟笼逻辑”",
+  "relatedHotId": 29,
+  "direction": "帮读者分清行为概念来源与虚构示例的边界，避免只看标题下结论。",
+  "framework": "合集｜三张情景卡串起购买、追加与复盘",
   "titles": [
-   "搜到两个券商号，哪个能问业务？",
-   "一条入驻帖的核验顺序"
+   "为什么买了鸟笼就想买鸟",
+   "买了一个杯子，为什么又添了一桌配件"
   ],
-  "imgStyle": "账号主页和官网渠道清单双栏对照",
+  "imgStyle": "三张情景卡串起购买、追加与复盘",
   "copyStyle": "投教图文",
   "eduCategory": "券商案例",
   "compliance": "待人工核对",
@@ -788,307 +788,307 @@ var topicPlans = [
 ];
 var viralContent = [
  {
-  "noteId": "6a46067a00000000210188d2",
-  "author": "中国银河证券股份有限公司深圳分公司",
-  "title": "新手如何看懂炒股界面（新手入门必看！！！）",
-  "link": "https://www.xiaohongshu.com/explore/6a46067a00000000210188d2",
-  "likes": 106,
+  "noteId": "63907317000000001e03c51e",
+  "author": "中信证券财富管家",
+  "title": "喜讯！中信证券正式入驻小红书!",
+  "link": "https://www.xiaohongshu.com/explore/63907317000000001e03c51e",
+  "likes": 6154,
   "collects": null,
-  "firstSeen": "2026-12-17",
+  "firstSeen": "2026-12-18",
+  "category": "科普",
+  "tags": [
+   "中信证券财富管家",
+   "科普"
+  ],
+  "sample": "当日账号页实采",
+  "id": 1,
+  "platform": "券商案例",
+  "analysis": "仅观察标题结构，入驻消息改成认证核对卡",
+  "template": "入驻消息改成认证核对卡，核实来源后以自己的例子重写。",
+  "viralScore": 0,
+  "bizLine": "投教"
+ },
+ {
+  "noteId": "6a4f47720000000006032fff",
+  "author": "中国银河证券股份有限公司深圳分公司",
+  "title": "谁懂？MACD从入门到精通全解析（建议收藏！）",
+  "link": "https://www.xiaohongshu.com/explore/6a4f47720000000006032fff",
+  "likes": 218,
+  "collects": null,
+  "firstSeen": "2026-12-18",
   "category": "攻略",
   "tags": [
    "中国银河证券股份有限公司深圳分公司",
    "攻略"
   ],
   "sample": "当日账号页实采",
-  "id": 1,
-  "platform": "券商案例",
-  "analysis": "标题结构观察（未取全文）｜把行情页拆成时间、价格和数量",
-  "template": "把行情页拆成时间、价格和数量",
-  "viralScore": 0,
-  "bizLine": "投教"
- },
- {
-  "noteId": "6967513d000000001a02763d",
-  "author": "中国银河证券股份有限公司深圳分公司",
-  "title": "股票交易核心知识整理",
-  "link": "https://www.xiaohongshu.com/explore/6967513d000000001a02763d",
-  "likes": 1703,
-  "collects": null,
-  "firstSeen": "2026-12-17",
-  "category": "科普",
-  "tags": [
-   "中国银河证券股份有限公司深圳分公司",
-   "科普"
-  ],
-  "sample": "当日账号页实采",
   "id": 2,
   "platform": "券商案例",
-  "analysis": "标题结构观察（未取全文）｜按委托前后整理术语",
-  "template": "按委托前后整理术语",
+  "analysis": "仅观察标题结构，术语入门先交代指标局限",
+  "template": "术语入门先交代指标局限，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6a2fbfde0000000020038e0c",
+  "noteId": "6a4b71a50000000006021da5",
   "author": "中国银河证券股份有限公司深圳分公司",
-  "title": "炒股人一定要懂A股资金的流转图！！！",
-  "link": "https://www.xiaohongshu.com/explore/6a2fbfde0000000020038e0c",
-  "likes": 799,
+  "title": "炒股必看的支撑位与压力位",
+  "link": "https://www.xiaohongshu.com/explore/6a4b71a50000000006021da5",
+  "likes": 231,
   "collects": null,
-  "firstSeen": "2026-12-17",
-  "category": "科普",
+  "firstSeen": "2026-12-18",
+  "category": "攻略",
   "tags": [
    "中国银河证券股份有限公司深圳分公司",
-   "科普"
+   "攻略"
   ],
   "sample": "当日账号页实采",
   "id": 3,
   "platform": "券商案例",
-  "analysis": "标题结构观察（未取全文）｜分色画出可取与可用的资金路径",
-  "template": "分色画出可取与可用的资金路径",
+  "analysis": "仅观察标题结构，拆解必看式标题的误导风险",
+  "template": "拆解必看式标题的误导风险，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6852753a000000001202e165",
-  "author": "上海证券有限责任公司",
-  "title": "官宣！上海证券正式入驻小红书啦~",
-  "link": "https://www.xiaohongshu.com/explore/6852753a000000001202e165",
-  "likes": 134,
+  "noteId": "6a48b2fc000000002100b326",
+  "author": "中国银河证券股份有限公司深圳分公司",
+  "title": "如何从0开始分析一只股票",
+  "link": "https://www.xiaohongshu.com/explore/6a48b2fc000000002100b326",
+  "likes": 430,
   "collects": null,
-  "firstSeen": "2026-12-17",
-  "category": "科普",
+  "firstSeen": "2026-12-18",
+  "category": "攻略",
   "tags": [
-   "上海证券有限责任公司",
-   "科普"
+   "中国银河证券股份有限公司深圳分公司",
+   "攻略"
   ],
   "sample": "当日账号页实采",
   "id": 4,
   "platform": "券商案例",
-  "analysis": "标题结构观察（未取全文）｜把入驻首帖做成服务索引",
-  "template": "把入驻首帖做成服务索引",
+  "analysis": "仅观察标题结构，把分析起点改为查阅披露文件",
+  "template": "把分析起点改为查阅披露文件，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6a2f9c66000000000f0166d4",
-  "author": "博时基金",
-  "title": "博时基金提醒您：谨防仿冒APP！警惕新骗局",
-  "link": "https://www.xiaohongshu.com/explore/6a2f9c66000000000f0166d4",
-  "likes": 689,
-  "collects": null,
-  "firstSeen": "2026-12-17",
-  "category": "避坑",
-  "tags": [
-   "博时基金",
-   "避坑"
-  ],
-  "sample": "当日账号页实采",
-  "id": 5,
-  "platform": "小红书",
-  "analysis": "标题结构观察（未取全文）｜用真假下载页对照核验来源",
-  "template": "用真假下载页对照核验来源",
-  "viralScore": 0,
-  "bizLine": "投教"
- },
- {
-  "noteId": "6b1a622600000000090149b4",
-  "author": "博时基金",
-  "title": "警惕“假贷款+冒名买基金”新骗局！",
-  "link": "https://www.xiaohongshu.com/explore/6b1a622600000000090149b4",
-  "likes": 486,
-  "collects": null,
-  "firstSeen": "2026-12-17",
-  "category": "避坑",
-  "tags": [
-   "博时基金",
-   "避坑"
-  ],
-  "sample": "当日账号页实采",
-  "id": 6,
-  "platform": "小红书",
-  "analysis": "标题结构观察（未取全文）｜把冒名贷款骗局拆成三处警报",
-  "template": "把冒名贷款骗局拆成三处警报",
-  "viralScore": 0,
-  "bizLine": "投教"
- },
- {
-  "noteId": "6b1f6e4c000000000d0062c9",
+  "noteId": "6b237549000000000e000990",
   "author": "蚂蚁基金",
-  "title": "“加息”到底加的是什么？一条视频讲明白",
-  "link": "https://www.xiaohongshu.com/explore/6b1f6e4c000000000d0062c9",
-  "likes": 231,
+  "title": "穿回到北宋，拿着65斤钱只能买块布？",
+  "link": "https://www.xiaohongshu.com/explore/6b237549000000000e000990",
+  "likes": 102,
   "collects": null,
-  "firstSeen": "2026-12-17",
+  "firstSeen": "2026-12-18",
   "category": "科普",
   "tags": [
    "蚂蚁基金",
    "科普"
   ],
   "sample": "当日账号页实采",
-  "id": 7,
+  "id": 5,
   "platform": "小红书",
-  "analysis": "标题结构观察（未取全文）｜先提问再对照两种利率名称",
-  "template": "先提问再对照两种利率名称",
+  "analysis": "仅观察标题结构，历史假设引出货币单位差别",
+  "template": "历史假设引出货币单位差别，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6b06932c000000001603dc94",
-  "author": "富国基金",
-  "title": "EP20：投资中，怎么做“有效的风险暴露”？",
-  "link": "https://www.xiaohongshu.com/explore/6b06932c000000001603dc94",
-  "likes": 167,
+  "noteId": "6b226826000000000d031221",
+  "author": "华夏基金",
+  "title": "短剧市场规模，已经接近电影票房的两倍？",
+  "link": "https://www.xiaohongshu.com/explore/6b226826000000000d031221",
+  "likes": 342,
   "collects": null,
-  "firstSeen": "2026-12-17",
+  "firstSeen": "2026-12-18",
+  "category": "科普",
+  "tags": [
+   "华夏基金",
+   "科普"
+  ],
+  "sample": "当日账号页实采",
+  "id": 6,
+  "platform": "小红书",
+  "analysis": "仅观察标题结构，跨行业对照先交代统计口径",
+  "template": "跨行业对照先交代统计口径，核实来源后以自己的例子重写。",
+  "viralScore": 0,
+  "bizLine": "投教"
+ },
+ {
+  "noteId": "6b233c2900000000130068b9",
+  "author": "富国基金",
+  "title": "12月缴存别错过，养老有规划，我们一起投！",
+  "link": "https://www.xiaohongshu.com/explore/6b233c2900000000130068b9",
+  "likes": 155,
+  "collects": null,
+  "firstSeen": "2026-12-18",
   "category": "避坑",
   "tags": [
    "富国基金",
    "避坑"
   ],
   "sample": "当日账号页实采",
-  "id": 8,
+  "id": 7,
   "platform": "小红书",
-  "analysis": "仅观察标题结构，未获取全文。从资产类别入手画出风险暴露分布图",
-  "template": "从资产类别入手画出风险暴露分布图",
+  "analysis": "仅观察标题结构，年末场景列出资料核对顺序",
+  "template": "年末场景列出资料核对顺序，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6affbae2000000002a00f807",
-  "author": "嘉实基金",
-  "title": "0帧起手玩理财|中短债的\"活钱竞争力\"在哪？",
-  "link": "https://www.xiaohongshu.com/explore/6affbae2000000002a00f807",
-  "likes": 132,
-  "collects": null,
-  "firstSeen": "2026-12-17",
-  "category": "科普",
-  "tags": [
-   "嘉实基金",
-   "科普"
-  ],
-  "sample": "当日账号页实采",
-  "id": 9,
-  "platform": "小红书",
-  "analysis": "仅观察标题结构，未获取全文。按用钱日期核对到账时间与净值波动",
-  "template": "按用钱日期核对到账时间与净值波动",
-  "viralScore": 0,
-  "bizLine": "投教"
- },
- {
-  "noteId": "6b1216ae000000000d007acf",
+  "noteId": "6b042f1e000000001601b91f",
   "author": "富国基金",
-  "title": "EP22：不同的债基，打法差异究竟在哪？",
-  "link": "https://www.xiaohongshu.com/explore/6b1216ae000000000d007acf",
-  "likes": 108,
+  "title": "EP19：市场回调，才是低波的考场？",
+  "link": "https://www.xiaohongshu.com/explore/6b042f1e000000001601b91f",
+  "likes": 111,
   "collects": null,
-  "firstSeen": "2026-12-17",
+  "firstSeen": "2026-12-18",
   "category": "科普",
   "tags": [
    "富国基金",
    "科普"
   ],
   "sample": "当日账号页实采",
-  "id": 10,
+  "id": 8,
   "platform": "小红书",
-  "analysis": "标题结构观察（未取全文）｜债基对照卡标明久期与信用风险",
-  "template": "债基对照卡标明久期与信用风险",
+  "analysis": "仅观察标题结构，系列问答聚焦风险承受边界",
+  "template": "系列问答聚焦风险承受边界，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6b07dc47000000002a03a367",
-  "author": "广发基金",
-  "title": "如果投资就像踢足球，你会选谁做前锋？",
-  "link": "https://www.xiaohongshu.com/explore/6b07dc47000000002a03a367",
-  "likes": 5864,
+  "noteId": "6b0d1399000000001603f240",
+  "author": "嘉实基金",
+  "title": "人生自在处|聊聊怎么在不确定里不慌？",
+  "link": "https://www.xiaohongshu.com/explore/6b0d1399000000001603f240",
+  "likes": 186,
   "collects": null,
-  "firstSeen": "2026-12-17",
+  "firstSeen": "2026-12-18",
+  "category": "攻略",
+  "tags": [
+   "嘉实基金",
+   "攻略"
+  ],
+  "sample": "当日账号页实采",
+  "id": 9,
+  "platform": "小红书",
+  "analysis": "仅观察标题结构，用不确定的生活开销引出预算",
+  "template": "用不确定的生活开销引出预算，核实来源后以自己的例子重写。",
+  "viralScore": 0,
+  "bizLine": "投教"
+ },
+ {
+  "noteId": "6b0938e500000000180381eb",
+  "author": "嘉实基金",
+  "title": "0帧起手玩理财|债市震荡的跑步法则",
+  "link": "https://www.xiaohongshu.com/explore/6b0938e500000000180381eb",
+  "likes": 170,
+  "collects": null,
+  "firstSeen": "2026-12-18",
   "category": "科普",
   "tags": [
-   "广发基金",
+   "嘉实基金",
+   "科普"
+  ],
+  "sample": "当日账号页实采",
+  "id": 10,
+  "platform": "小红书",
+  "analysis": "仅观察标题结构，用时间轴说明净值波动",
+  "template": "用时间轴说明净值波动，核实来源后以自己的例子重写。",
+  "viralScore": 0,
+  "bizLine": "投教"
+ },
+ {
+  "noteId": "6b0520e9000000002a02ed90",
+  "author": "嘉实基金",
+  "title": "人生自在处|关于未来，你有标准答案吗？",
+  "link": "https://www.xiaohongshu.com/explore/6b0520e9000000002a02ed90",
+  "likes": 108,
+  "collects": null,
+  "firstSeen": "2026-12-18",
+  "category": "科普",
+  "tags": [
+   "嘉实基金",
    "科普"
   ],
   "sample": "当日账号页实采",
   "id": 11,
   "platform": "小红书",
-  "analysis": "仅观察标题结构，未获取全文。借球场位置讲解资金用途与风险分工",
-  "template": "借球场位置讲解资金用途与风险分工",
+  "analysis": "仅观察标题结构，将未来目标分成不同期限",
+  "template": "将未来目标分成不同期限，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6b1b6f890000000029012912",
-  "author": "嘉实基金",
-  "title": "0帧起手玩理财|理财中的3个月意味着什么？",
-  "link": "https://www.xiaohongshu.com/explore/6b1b6f890000000029012912",
-  "likes": 145,
+  "noteId": "6b0f7aa300000000200043e6",
+  "author": "鹏华基金",
+  "title": "鹏仔星际日志|AI如何给新药研发“踩油门”",
+  "link": "https://www.xiaohongshu.com/explore/6b0f7aa300000000200043e6",
+  "likes": 158,
   "collects": null,
-  "firstSeen": "2026-12-17",
-  "category": "科普",
+  "firstSeen": "2026-12-18",
+  "category": "攻略",
   "tags": [
-   "嘉实基金",
-   "科普"
+   "鹏华基金",
+   "攻略"
   ],
   "sample": "当日账号页实采",
   "id": 12,
   "platform": "小红书",
-  "analysis": "标题结构观察（未取全文）｜把三个月换算为具体用钱日期",
-  "template": "把三个月换算为具体用钱日期",
+  "analysis": "仅观察标题结构，用科幻场景解释技术名词",
+  "template": "用科幻场景解释技术名词，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6b0e88390000000030026ae5",
-  "author": "嘉实基金",
-  "title": "人生自在处|资产配置要服从人生规划",
-  "link": "https://www.xiaohongshu.com/explore/6b0e88390000000030026ae5",
-  "likes": 147,
+  "noteId": "6b0e676c000000002503da8c",
+  "author": "天弘基金",
+  "title": "养只人类可太费猫了，还好有《人间钱话》",
+  "link": "https://www.xiaohongshu.com/explore/6b0e676c000000002503da8c",
+  "likes": 3320,
   "collects": null,
-  "firstSeen": "2026-12-17",
+  "firstSeen": "2026-12-18",
   "category": "科普",
   "tags": [
-   "嘉实基金",
+   "天弘基金",
    "科普"
   ],
   "sample": "当日账号页实采",
   "id": 13,
   "platform": "小红书",
-  "analysis": "标题结构观察（未取全文）｜从生活目标倒推资金期限",
-  "template": "从生活目标倒推资金期限",
+  "analysis": "仅观察标题结构，换成宠物视角列养育开支",
+  "template": "换成宠物视角列养育开支，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6b0e877b000000002703e3b9",
-  "author": "嘉实基金",
-  "title": "人生自在处|算清这些，才能不做不喜欢的事",
-  "link": "https://www.xiaohongshu.com/explore/6b0e877b000000002703e3b9",
-  "likes": 143,
+  "noteId": "6b054aa5000000002b0249e6",
+  "author": "天弘基金",
+  "title": "我怀疑古人造词的时候，偷看了我的账户",
+  "link": "https://www.xiaohongshu.com/explore/6b054aa5000000002b0249e6",
+  "likes": 1121,
   "collects": null,
-  "firstSeen": "2026-12-17",
+  "firstSeen": "2026-12-18",
   "category": "科普",
   "tags": [
-   "嘉实基金",
+   "天弘基金",
    "科普"
   ],
   "sample": "当日账号页实采",
   "id": 14,
   "platform": "小红书",
-  "analysis": "标题结构观察（未取全文）｜把固定支出填入月度表",
-  "template": "把固定支出填入月度表",
+  "analysis": "仅观察标题结构，从日常用词拆解财经术语",
+  "template": "从日常用词拆解财经术语，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6b1bc13f0000000025039c22",
+  "noteId": "6b053547000000002b01f907",
   "author": "天弘基金",
-  "title": "看似都是红利指数，其实节奏大有不同",
-  "link": "https://www.xiaohongshu.com/explore/6b1bc13f0000000025039c22",
-  "likes": 134,
+  "title": "徒步局也能学理财？听大家聊聊积累与稳行",
+  "link": "https://www.xiaohongshu.com/explore/6b053547000000002b01f907",
+  "likes": 363,
   "collects": null,
-  "firstSeen": "2026-12-17",
+  "firstSeen": "2026-12-18",
   "category": "科普",
   "tags": [
    "天弘基金",
@@ -1097,19 +1097,19 @@ var viralContent = [
   "sample": "当日账号页实采",
   "id": 15,
   "platform": "小红书",
-  "analysis": "标题结构观察（未取全文）｜同名风格指数对照编制规则",
-  "template": "同名风格指数对照编制规则",
+  "analysis": "仅观察标题结构，用徒步装备比喻应急准备",
+  "template": "用徒步装备比喻应急准备，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6b1fc61f000000000202f4f1",
+  "noteId": "6af5947a000000002b03c26b",
   "author": "天弘基金",
-  "title": "快开门！没人告诉我，慌是可以人传人的啊",
-  "link": "https://www.xiaohongshu.com/explore/6b1fc61f000000000202f4f1",
-  "likes": 302,
+  "title": "给小朋友看的财商课—什么是延迟满足",
+  "link": "https://www.xiaohongshu.com/explore/6af5947a000000002b03c26b",
+  "likes": 148,
   "collects": null,
-  "firstSeen": "2026-12-17",
+  "firstSeen": "2026-12-18",
   "category": "科普",
   "tags": [
    "天弘基金",
@@ -1118,92 +1118,92 @@ var viralContent = [
   "sample": "当日账号页实采",
   "id": 16,
   "platform": "小红书",
-  "analysis": "标题结构观察（未取全文）｜群聊场景引出情绪传染",
-  "template": "群聊场景引出情绪传染",
+  "analysis": "仅观察标题结构，用零花钱场景设计亲子问答",
+  "template": "用零花钱场景设计亲子问答，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6aed789e000000002c00171b",
-  "author": "广发基金",
-  "title": "定投基金，一定要选高波动的品类吗？",
-  "link": "https://www.xiaohongshu.com/explore/6aed789e000000002c00171b",
-  "likes": 895,
+  "noteId": "6aed6b2f000000002a013455",
+  "author": "天弘基金",
+  "title": "同样是基金，带“红利”的有什么不一样？",
+  "link": "https://www.xiaohongshu.com/explore/6aed6b2f000000002a013455",
+  "likes": 365,
   "collects": null,
-  "firstSeen": "2026-12-17",
-  "category": "攻略",
+  "firstSeen": "2026-12-18",
+  "category": "科普",
   "tags": [
-   "广发基金",
-   "攻略"
+   "天弘基金",
+   "科普"
   ],
   "sample": "当日账号页实采",
   "id": 17,
   "platform": "小红书",
-  "analysis": "标题结构观察（未取全文）｜用两条模拟曲线比较定投波动",
-  "template": "用两条模拟曲线比较定投波动",
+  "analysis": "仅观察标题结构，对照基金名称和实际跟踪对象",
+  "template": "对照基金名称和实际跟踪对象，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6b0e9e2c0000000009022c85",
-  "author": "景顺长城基金",
-  "title": "固收+别再闭眼挑啦，先对号，再入座",
-  "link": "https://www.xiaohongshu.com/explore/6b0e9e2c0000000009022c85",
-  "likes": 409,
+  "noteId": "6b23a4cc000000001201eab9",
+  "author": "博时基金",
+  "title": "盘点11月经济数据：三个重点看明白！",
+  "link": "https://www.xiaohongshu.com/explore/6b23a4cc000000001201eab9",
+  "likes": 551,
   "collects": null,
-  "firstSeen": "2026-12-17",
-  "category": "避坑",
+  "firstSeen": "2026-12-18",
+  "category": "合集榜单",
   "tags": [
-   "景顺长城基金",
-   "避坑"
+   "博时基金",
+   "合集榜单"
   ],
   "sample": "当日账号页实采",
   "id": 18,
   "platform": "小红书",
-  "analysis": "标题结构观察（未取全文）｜画出固收产品的权益范围",
-  "template": "画出固收产品的权益范围",
+  "analysis": "仅观察标题结构，按月份制作数据出处卡",
+  "template": "按月份制作数据出处卡，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6af580a6000000001c032b51",
-  "author": "景顺长城基金",
-  "title": "为什么我们躲不过泡沫？",
-  "link": "https://www.xiaohongshu.com/explore/6af580a6000000001c032b51",
-  "likes": 296,
+  "noteId": "6afd2ed10000000023012890",
+  "author": "博时基金",
+  "title": "市场波动较大？聊聊“固收+”！",
+  "link": "https://www.xiaohongshu.com/explore/6afd2ed10000000023012890",
+  "likes": 1230,
   "collects": null,
-  "firstSeen": "2026-12-17",
+  "firstSeen": "2026-12-18",
   "category": "科普",
   "tags": [
-   "景顺长城基金",
+   "博时基金",
    "科普"
   ],
   "sample": "当日账号页实采",
   "id": 19,
   "platform": "小红书",
-  "analysis": "标题结构观察（未取全文）｜用行为实验解释从众心理",
-  "template": "用行为实验解释从众心理",
+  "analysis": "仅观察标题结构，解释产品名称中加号的含义",
+  "template": "解释产品名称中加号的含义，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  },
  {
-  "noteId": "6afbe970000000002301073c",
-  "author": "鹏华基金",
-  "title": "聊聊你近期投资规划|市场很热闹,操作先存档",
-  "link": "https://www.xiaohongshu.com/explore/6afbe970000000002301073c",
-  "likes": 110,
+  "noteId": "6ad0917a000000001802f4dc",
+  "author": "博时基金",
+  "title": "公募基金运作规则大修，投资者该关注什么？",
+  "link": "https://www.xiaohongshu.com/explore/6ad0917a000000001802f4dc",
+  "likes": 1147,
   "collects": null,
-  "firstSeen": "2026-12-17",
-  "category": "教程",
+  "firstSeen": "2026-12-18",
+  "category": "科普",
   "tags": [
-   "鹏华基金",
-   "教程"
+   "博时基金",
+   "科普"
   ],
   "sample": "当日账号页实采",
   "id": 20,
   "platform": "小红书",
-  "analysis": "标题结构观察（未取全文）｜设置一页操作前记录表",
-  "template": "设置一页操作前记录表",
+  "analysis": "仅观察标题结构，用修订前后对照表读规则",
+  "template": "用修订前后对照表读规则，核实来源后以自己的例子重写。",
   "viralScore": 0,
   "bizLine": "投教"
  }
