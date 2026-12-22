@@ -754,12 +754,11 @@ var topicPlans = [
 ];
 var viralContent = [
  {
-  "noteId": "6b28998d000000000c00f04e",
-  "id": 1,
-  "title": "别被这张黄金ETF增持图骗了！",
-  "author": "金泽学姐",
-  "link": "https://www.xiaohongshu.com/explore/6b28998d000000000c00f04e",
-  "likes": 113,
+  "noteId": "6b2888360000000004019164",
+  "title": "12月20日，总台《财经调查》栏目曝光在个别地区的二手农机市场，一些不法商家通过借户申领、虚购报补、违规倒卖等行为，套取国家的惠农补贴资金，其中江苏昆山市存在相关问题。",
+  "author": "央视财经",
+  "link": "https://www.xiaohongshu.com/explore/6b2888360000000004019164",
+  "likes": 474,
   "collects": null,
   "platform": "小红书",
   "firstSeen": "2026-12-22",
@@ -770,13 +769,55 @@ var viralContent = [
   ],
   "analysis": "原帖发表于 2026-12-21。可参考标题如何交代读者问题和使用场景。",
   "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
-  "viralScore": 113,
+  "viralScore": 474,
   "bizLine": "投教",
-  "sample": "发布于 2026-12-21"
+  "sample": "发布于 2026-12-21",
+  "id": 1
+ },
+ {
+  "noteId": "6b28e043000000000202f814",
+  "title": "魔幻！Claude买了瓶中国试剂，A股涨了38亿",
+  "author": "硅基魔女",
+  "link": "https://www.xiaohongshu.com/explore/6b28e043000000000202f814",
+  "likes": 468,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-12-21",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-12-21。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 468,
+  "bizLine": "投教",
+  "sample": "发布于 2026-12-21",
+  "id": 2
+ },
+ {
+  "noteId": "6b28dd8b0000000006026ce4",
+  "title": "12月21日都帅收评：网络安全能持续吗？",
+  "author": "都业华",
+  "link": "https://www.xiaohongshu.com/explore/6b28dd8b0000000006026ce4",
+  "likes": 439,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-12-21",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-12-21。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 439,
+  "bizLine": "投教",
+  "sample": "发布于 2026-12-21",
+  "id": 3
  },
  {
   "noteId": "6b28ea500000000012039137",
-  "id": 2,
   "title": "12月21日A股点评：明天会怎么走？",
   "author": "董学涨",
   "link": "https://www.xiaohongshu.com/explore/6b28ea500000000012039137",
@@ -793,11 +834,11 @@ var viralContent = [
   "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
   "viralScore": 211,
   "bizLine": "投教",
-  "sample": "发布于 2026-12-21"
+  "sample": "发布于 2026-12-21",
+  "id": 4
  },
  {
   "noteId": "6b2934f4000000000901d66f",
-  "id": 3,
   "title": "亏的都能买好几c了",
   "author": "Axian",
   "link": "https://www.xiaohongshu.com/explore/6b2934f4000000000901d66f",
@@ -814,6 +855,322 @@ var viralContent = [
   "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
   "viralScore": 128,
   "bizLine": "投教",
-  "sample": "发布于 2026-12-21"
+  "sample": "发布于 2026-12-21",
+  "id": 5
+ },
+ {
+  "noteId": "6b28f14f0000000028012621",
+  "title": "震荡修复，静待花开",
+  "author": "财经成总",
+  "link": "https://www.xiaohongshu.com/explore/6b28f14f0000000028012621",
+  "likes": 125,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-12-21",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-12-21。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 125,
+  "bizLine": "投教",
+  "sample": "发布于 2026-12-21",
+  "id": 6
+ },
+ {
+  "noteId": "6b28998d000000000c00f04e",
+  "title": "别被这张黄金ETF增持图骗了！",
+  "author": "金泽学姐",
+  "link": "https://www.xiaohongshu.com/explore/6b28998d000000000c00f04e",
+  "likes": 113,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-12-21",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-12-21。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 113,
+  "bizLine": "投教",
+  "sample": "发布于 2026-12-21",
+  "id": 7
+ },
+ {
+  "noteId": "6b28ec58000000002801128f",
+  "title": "12月22日周二前瞻 明天就一个字！",
+  "author": "子义见市",
+  "link": "https://www.xiaohongshu.com/explore/6b28ec58000000002801128f",
+  "likes": 113,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-12-21",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-12-21。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 113,
+  "bizLine": "投教",
+  "sample": "发布于 2026-12-21",
+  "id": 8
+ },
+ {
+  "noteId": "6b28c1dc000000000401f2bd",
+  "title": "即将送走2026",
+  "author": "李大霄",
+  "link": "https://www.xiaohongshu.com/explore/6b28c1dc000000000401f2bd",
+  "likes": 107,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-12-21",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-12-21。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 107,
+  "bizLine": "投教",
+  "sample": "发布于 2026-12-21",
+  "id": 9
+ },
+ {
+  "noteId": "6b0c2340000000002303eb1b",
+  "title": "“APP都不敢点开了”，银行理财大面积回撤",
+  "author": "第一财经",
+  "link": "https://www.xiaohongshu.com/explore/6b0c2340000000002303eb1b",
+  "likes": 142,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-11-29",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-11-29。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 142,
+  "bizLine": "投教",
+  "sample": "发布于 2026-11-29",
+  "id": 10
+ },
+ {
+  "noteId": "6b095b48000000002500a5d7",
+  "title": "个人认购大额存单起点降低至10万元",
+  "author": "财联社",
+  "link": "https://www.xiaohongshu.com/explore/6b095b48000000002500a5d7",
+  "likes": 8622,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-11-27",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-11-27。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 8622,
+  "bizLine": "投教",
+  "sample": "发布于 2026-11-27",
+  "id": 11
+ },
+ {
+  "noteId": "6b0990aa000000001802fdcb",
+  "title": "钱生钱的 30 个位置，你的钱放在哪？",
+  "author": "慢慢懂钱",
+  "link": "https://www.xiaohongshu.com/explore/6b0990aa000000001802fdcb",
+  "likes": 7708,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-11-27",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-11-27。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 7708,
+  "bizLine": "投教",
+  "sample": "发布于 2026-11-27",
+  "id": 12
+ },
+ {
+  "noteId": "6b092ab7000000002a03a123",
+  "title": "年底别着急交个人养老金，先算一算能省多少",
+  "author": "芸芸来了",
+  "link": "https://www.xiaohongshu.com/explore/6b092ab7000000002a03a123",
+  "likes": 1294,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-11-27",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-11-27。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 1294,
+  "bizLine": "投教",
+  "sample": "发布于 2026-11-27",
+  "id": 13
+ },
+ {
+  "noteId": "6b098529000000002b039786",
+  "title": "三年马上到期了 现在哪个银行利率高点",
+  "author": "微白",
+  "link": "https://www.xiaohongshu.com/explore/6b098529000000002b039786",
+  "likes": 381,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-11-27",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-11-27。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 381,
+  "bizLine": "投教",
+  "sample": "发布于 2026-11-27",
+  "id": 14
+ },
+ {
+  "noteId": "6b07e8cc000000002b03591c",
+  "title": "R2理财也亏了？这次真不是产品出问题",
+  "author": "老朱和钱多多",
+  "link": "https://www.xiaohongshu.com/explore/6b07e8cc000000002b03591c",
+  "likes": 389,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-11-26",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-11-26。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 389,
+  "bizLine": "投教",
+  "sample": "发布于 2026-11-26",
+  "id": 15
+ },
+ {
+  "noteId": "6b06d9e0000000002a028d0f",
+  "title": "家庭夫妻应该有的四个帐户",
+  "author": "情感财富管理",
+  "link": "https://www.xiaohongshu.com/explore/6b06d9e0000000002a028d0f",
+  "likes": 192,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-11-25",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-11-25。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 192,
+  "bizLine": "投教",
+  "sample": "发布于 2026-11-25",
+  "id": 16
+ },
+ {
+  "noteId": "6b065832000000002903ff6f",
+  "title": "摩根基金首只主动ETF上市了！一图看懂",
+  "author": "摩根资产管理",
+  "link": "https://www.xiaohongshu.com/explore/6b065832000000002903ff6f",
+  "likes": 162,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-11-25",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-11-25。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 162,
+  "bizLine": "投教",
+  "sample": "发布于 2026-11-25",
+  "id": 17
+ },
+ {
+  "noteId": "6b053fb4000000002c00df93",
+  "title": "《理财地图》第一站—基金",
+  "author": "天弘指数基金",
+  "link": "https://www.xiaohongshu.com/explore/6b053fb4000000002c00df93",
+  "likes": 678,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-11-24",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-11-24。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 678,
+  "bizLine": "投教",
+  "sample": "发布于 2026-11-24",
+  "id": 18
+ },
+ {
+  "noteId": "6b03e2ed000000001603f0c2",
+  "title": "价值优选，让ETF更主动！",
+  "author": "富国基金",
+  "link": "https://www.xiaohongshu.com/explore/6b03e2ed000000001603f0c2",
+  "likes": 1062,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-11-23",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-11-23。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 1062,
+  "bizLine": "投教",
+  "sample": "发布于 2026-11-23",
+  "id": 19
+ },
+ {
+  "noteId": "6b02cc73000000001802ec75",
+  "title": "黄金暴跌，买金的年轻人都咋样了？",
+  "author": "三联生活周刊",
+  "link": "https://www.xiaohongshu.com/explore/6b02cc73000000001802ec75",
+  "likes": 314,
+  "collects": null,
+  "platform": "小红书",
+  "firstSeen": "2026-12-22",
+  "publishDate": "2026-11-22",
+  "category": "投教参考",
+  "tags": [
+   "投教参考"
+  ],
+  "analysis": "原帖发表于 2026-11-22。可参考标题如何交代读者问题和使用场景。",
+  "template": "围绕标题提出的问题设计核对清单，保留原文及风险提示。",
+  "viralScore": 314,
+  "bizLine": "投教",
+  "sample": "发布于 2026-11-22",
+  "id": 20
  }
 ];
