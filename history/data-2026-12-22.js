@@ -755,7 +755,7 @@ var topicPlans = [
 var viralContent = [
  {
   "noteId": "6b21ecac000000000d006757",
-  "id": "6b21ecac000000000d006757",
+  "id": 1,
   "title": "看懂这只余额宝广告，最后才是彩蛋～",
   "author": "Top创意广告",
   "link": "https://www.xiaohongshu.com/explore/6b21ecac000000000d006757",
@@ -776,7 +776,7 @@ var viralContent = [
  },
  {
   "noteId": "6b29b497000000000901d2af",
-  "id": "6b29b497000000000901d2af",
+  "id": 2,
   "title": "2026年12月22日，星期二，农历丙午马年十一月十四，每天一分钟，掌握天下事！",
   "author": "筷子喝粥",
   "link": "https://www.xiaohongshu.com/explore/6b29b497000000000901d2af",

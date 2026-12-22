@@ -755,7 +755,7 @@ var topicPlans = [
 var viralContent = [
  {
   "noteId": "6b2615a1000000000f028cd8",
-  "id": "6b2615a1000000000f028cd8",
+  "id": 1,
   "title": "🔥A股下周大事件（12.21-12.25）",
   "author": "江海证券小白鲸",
   "link": "https://www.xiaohongshu.com/explore/6b2615a1000000000f028cd8",
@@ -776,7 +776,7 @@ var viralContent = [
  },
  {
   "noteId": "6b25992d000000000f0307ab",
-  "id": "6b25992d000000000f0307ab",
+  "id": 2,
   "title": "我超威Ant止损走人😂",
   "author": "本是无聊之人",
   "link": "https://www.xiaohongshu.com/explore/6b25992d000000000f0307ab",

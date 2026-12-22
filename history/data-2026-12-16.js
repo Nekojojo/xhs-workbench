@@ -785,7 +785,7 @@ var topicPlans = [
 var viralContent = [
  {
   "noteId": "6b215c7c00000000150275e9",
-  "id": "6b215c7c00000000150275e9",
+  "id": 1,
   "title": "攒钱这件事，原来也可以这么有趣！",
   "author": "余额宝",
   "link": "https://www.xiaohongshu.com/explore/6b215c7c00000000150275e9",
@@ -806,7 +806,7 @@ var viralContent = [
  },
  {
   "noteId": "6b225007000000002501c453",
-  "id": "6b225007000000002501c453",
+  "id": 2,
   "title": "用查理·芒格的思维，做普通人的基金定投",
   "author": "汇添富基金CUAM",
   "link": "https://www.xiaohongshu.com/explore/6b225007000000002501c453",
@@ -827,7 +827,7 @@ var viralContent = [
  },
  {
   "noteId": "6b2147f4000000001100f854",
-  "id": "6b2147f4000000001100f854",
+  "id": 3,
   "title": "新品首发丨一摇生财，一响黄金万两",
   "author": "JEMPER君佩",
   "link": "https://www.xiaohongshu.com/explore/6b2147f4000000001100f854",
@@ -848,7 +848,7 @@ var viralContent = [
  },
  {
   "noteId": "6b222530000000001203802b",
-  "id": "6b222530000000001203802b",
+  "id": 4,
   "title": "12月16日个人学习复盘",
   "author": "winmoe",
   "link": "https://www.xiaohongshu.com/explore/6b222530000000001203802b",
@@ -869,7 +869,7 @@ var viralContent = [
  },
  {
   "noteId": "6b2227a60000000004018955",
-  "id": "6b2227a60000000004018955",
+  "id": 5,
   "title": "12.16：主线很清晰！",
   "author": "凡大叔玩量化",
   "link": "https://www.xiaohongshu.com/explore/6b2227a60000000004018955",
@@ -890,7 +890,7 @@ var viralContent = [
  },
  {
   "noteId": "6b2204bf000000002a007081",
-  "id": "6b2204bf000000002a007081",
+  "id": 6,
   "title": "全城暴风雨的夜，我的七位哥哥申请出战！",
   "author": "天弘基金",
   "link": "https://www.xiaohongshu.com/explore/6b2204bf000000002a007081",
@@ -911,7 +911,7 @@ var viralContent = [
  },
  {
   "noteId": "6b2259ce000000000e001204",
-  "id": "6b2259ce000000000e001204",
+  "id": 7,
   "title": "12月16日A股点评：明天能否8连阳？",
   "author": "董学涨",
   "link": "https://www.xiaohongshu.com/explore/6b2259ce000000000e001204",
@@ -932,7 +932,7 @@ var viralContent = [
  },
  {
   "noteId": "6b22073c0000000006027061",
-  "id": "6b22073c0000000006027061",
+  "id": 8,
   "title": "12月16日仓位优化思路",
   "author": "龙王789",
   "link": "https://www.xiaohongshu.com/explore/6b22073c0000000006027061",
@@ -953,7 +953,7 @@ var viralContent = [
  },
  {
   "noteId": "6b215a8000000000090177a4",
-  "id": "6b215a8000000000090177a4",
+  "id": 9,
   "title": "攒人们集合啦！一起加入超赞大家庭",
   "author": "余额宝",
   "link": "https://www.xiaohongshu.com/explore/6b215a8000000000090177a4",
@@ -974,7 +974,7 @@ var viralContent = [
  },
  {
   "noteId": "6b22440c000000000901f32f",
-  "id": "6b22440c000000000901f32f",
+  "id": 10,
   "title": "保持富态这一块儿",
   "author": "支付宝",
   "link": "https://www.xiaohongshu.com/explore/6b22440c000000000901f32f",
@@ -995,7 +995,7 @@ var viralContent = [
  },
  {
   "noteId": "6b226826000000000d031221",
-  "id": "6b226826000000000d031221",
+  "id": 11,
   "title": "短剧市场规模，已经接近电影票房的两倍？",
   "author": "华夏基金",
   "link": "https://www.xiaohongshu.com/explore/6b226826000000000d031221",
@@ -1016,7 +1016,7 @@ var viralContent = [
  },
  {
   "noteId": "6b225abc000000002a007c35",
-  "id": "6b225abc000000002a007c35",
+  "id": 12,
   "title": "成年女性最大的底气，不是婚姻，是现金流",
   "author": "🐻小熊书心",
   "link": "https://www.xiaohongshu.com/explore/6b225abc000000002a007c35",
@@ -1037,7 +1037,7 @@ var viralContent = [
  },
  {
   "noteId": "6b228257000000000202f8a3",
-  "id": "6b228257000000000202f8a3",
+  "id": 13,
   "title": "我不允许还有人没买到85元600g的瑞士莲!!!",
   "author": "Lindt瑞士莲软心巧克力",
   "link": "https://www.xiaohongshu.com/explore/6b228257000000000202f8a3",
@@ -1058,7 +1058,7 @@ var viralContent = [
  },
  {
   "noteId": "6b2217f8000000000c00c1bb",
-  "id": "6b2217f8000000000c00c1bb",
+  "id": 14,
   "title": "半导体设备，这次明牌了",
   "author": "与时为友",
   "link": "https://www.xiaohongshu.com/explore/6b2217f8000000000c00c1bb",

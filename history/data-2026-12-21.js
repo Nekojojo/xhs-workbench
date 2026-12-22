@@ -755,7 +755,7 @@ var topicPlans = [
 var viralContent = [
  {
   "noteId": "6b28998d000000000c00f04e",
-  "id": "6b28998d000000000c00f04e",
+  "id": 1,
   "title": "别被这张黄金ETF增持图骗了！",
   "author": "金泽学姐",
   "link": "https://www.xiaohongshu.com/explore/6b28998d000000000c00f04e",
@@ -776,7 +776,7 @@ var viralContent = [
  },
  {
   "noteId": "6b28ea500000000012039137",
-  "id": "6b28ea500000000012039137",
+  "id": 2,
   "title": "12月21日A股点评：明天会怎么走？",
   "author": "董学涨",
   "link": "https://www.xiaohongshu.com/explore/6b28ea500000000012039137",
@@ -797,7 +797,7 @@ var viralContent = [
  },
  {
   "noteId": "6b2934f4000000000901d66f",
-  "id": "6b2934f4000000000901d66f",
+  "id": 3,
   "title": "亏的都能买好几c了",
   "author": "Axian",
   "link": "https://www.xiaohongshu.com/explore/6b2934f4000000000901d66f",

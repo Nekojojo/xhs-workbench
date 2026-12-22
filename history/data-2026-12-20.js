@@ -755,7 +755,7 @@ var topicPlans = [
 var viralContent = [
  {
   "noteId": "6b27e12d000000000401b211",
-  "id": "6b27e12d000000000401b211",
+  "id": 1,
   "title": "讲讲明天预期",
   "author": "MU总理财日记",
   "link": "https://www.xiaohongshu.com/explore/6b27e12d000000000401b211",

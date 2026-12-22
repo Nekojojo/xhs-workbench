@@ -785,7 +785,7 @@ var topicPlans = [
 var viralContent = [
  {
   "noteId": "6b2153ab0000000012039c6a",
-  "id": "6b2153ab0000000012039c6a",
+  "id": 1,
   "title": "12月15日汪汪队数据，依然科创五零。",
   "author": "汪汪队观察员",
   "link": "https://www.xiaohongshu.com/explore/6b2153ab0000000012039c6a",
@@ -806,7 +806,7 @@ var viralContent = [
  },
  {
   "noteId": "6b20f0cc000000001003f69d",
-  "id": "6b20f0cc000000001003f69d",
+  "id": 2,
   "title": "6个亿没人领",
   "author": "喜胖（🎾无水2.0版）",
   "link": "https://www.xiaohongshu.com/explore/6b20f0cc000000001003f69d",
@@ -827,7 +827,7 @@ var viralContent = [
  },
  {
   "noteId": "6b21109800000000280207ab",
-  "id": "6b21109800000000280207ab",
+  "id": 3,
   "title": "从中国航展看赛道机遇",
   "author": "博时基金",
   "link": "https://www.xiaohongshu.com/explore/6b21109800000000280207ab",
@@ -848,7 +848,7 @@ var viralContent = [
  },
  {
   "noteId": "6b2110930000000009016673",
-  "id": "6b2110930000000009016673",
+  "id": 4,
   "title": "半导体的主线逻辑已经变了？",
   "author": "华夏基金",
   "link": "https://www.xiaohongshu.com/explore/6b2110930000000009016673",
