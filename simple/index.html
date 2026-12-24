@@ -55,8 +55,8 @@ body{--rail:205px}.side{scrollbar-width:thin;scrollbar-color:#dbdbdf transparent
  const app=document.getElementById('app');
  const section=document.createElement('aside');
  section.id='wb24-live-entry';
- section.setAttribute('aria-label','12 月 24 日补充版入口');
- section.innerHTML='<strong>12 月 24 日补充版</strong><div><a href="/xhs-workbench/supplements/2026-12-24/simple/">简易版</a><a href="/xhs-workbench/supplements/2026-12-24/">完整版</a></div>';
+ section.setAttribute('aria-label','12 月 24 日入口');
+ section.innerHTML='<strong>12 月 24 日</strong><div><a href="/xhs-workbench/supplements/2026-12-24/simple/">简易版</a><a href="/xhs-workbench/supplements/2026-12-24/">完整版</a></div>';
  function linkSupplement(){
    const content=app.querySelector('main#main');
    if(content && section.parentNode!==content) content.prepend(section);
